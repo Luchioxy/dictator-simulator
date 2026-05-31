@@ -1,0 +1,98 @@
+{
+  "id": "mubarak",
+  "name": "穆巴拉克",
+  "country": "埃及",
+  "era": "1981-2011",
+  "rulingStyle": "稳定独裁",
+  "rulingStyleDescription": "用'反恐'和'稳定'换取西方默认。美国每年固定军援，但被绑定外交政策。表面民主实际一党独大。",
+  "skills": [
+    {
+      "id": "mubarak_emergency",
+      "name": "紧急状态法",
+      "description": "永久维持特殊权力，反对派可随意逮捕",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "secretPolice": 20,
+        "informationControl": 20
+      },
+      "cost": "民众不满持续累积，国际批评",
+      "costEffects": {
+        "publicSupport": -15,
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "mubarak_aid",
+      "name": "美国援助",
+      "description": "每年获得固定军援和资源",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 10,
+        "militaryStrength": 10
+      },
+      "cost": "外交政策被绑定，不能完全自主",
+      "costEffects": {
+        "internationalPrestige": -5
+      }
+    },
+    {
+      "id": "mubarak_terror",
+      "name": "反恐牌",
+      "description": "用反恐叙事压制反对派",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 10,
+        "secretPolice": 10
+      },
+      "cost": "实际恐怖主义问题被忽视",
+      "costEffects": {
+        "publicSupport": -5
+      }
+    }
+  ],
+  "historicalBaggage": "前任被刺杀——你永远活在恐惧中，安全开支永久+20%",
+  "baggageEffects": {
+    "economy": -5
+  },
+  "obsession": "执政到死，平稳交班",
+  "difficulty": 2,
+  "quote": "稳定是埃及最大的财富。",
+  "eventChain": [
+    {
+      "id": "mubarak_sadat",
+      "title": "萨达特之死",
+      "triggerRound": 1,
+      "description": "继承遇刺总统的位置"
+    },
+    {
+      "id": "mubarak_brotherhood",
+      "title": "穆兄会崛起",
+      "triggerRound": 3,
+      "description": "伊斯兰主义反对派壮大"
+    },
+    {
+      "id": "mubarak_gulf",
+      "title": "海湾战争",
+      "triggerRound": 5,
+      "description": "选边站的外交博弈"
+    },
+    {
+      "id": "mubarak_son",
+      "title": "继承人问题",
+      "triggerRound": 7,
+      "description": "培养儿子接班引发不满"
+    },
+    {
+      "id": "mubarak_tahrir",
+      "title": "解放广场",
+      "triggerRound": 9,
+      "description": "阿拉伯之春，全民起义"
+    }
+  ]
+}

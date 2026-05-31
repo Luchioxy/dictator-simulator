@@ -1,0 +1,98 @@
+{
+  "id": "stalin",
+  "name": "约瑟夫·斯大林",
+  "country": "苏联",
+  "era": "1924-1953",
+  "rulingStyle": "恐惧统治",
+  "rulingStyleDescription": "所有忠诚度显示永远是'极高'（无论真实值如何）。每5回合自动触发一次'清洗'，随机移除一名顾问并替换。秘密警察效率+30%，但官僚效率永久-15%。",
+  "skills": [
+    {
+      "id": "stalin_great_purge",
+      "name": "大清洗",
+      "description": "一次性清除所有忠诚度低于60的势力领袖，权力大幅上升",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryLoyalty": 30,
+        "secretPolice": 20
+      },
+      "cost": "触发'恐怖蔓延'：未来5回合所有事件选项效果减弱",
+      "costEffects": {
+        "bureaucraticEfficiency": -10,
+        "publicSupport": -10
+      }
+    },
+    {
+      "id": "stalin_five_year",
+      "name": "五年计划",
+      "description": "强制集中资源发展重工业，经济属性大幅提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 30,
+        "militaryStrength": 15
+      },
+      "cost": "10回合内无法调整经济决策，错过随机好机会",
+      "costEffects": {
+        "foreignCapital": -10
+      }
+    },
+    {
+      "id": "stalin_cult",
+      "name": "个人崇拜",
+      "description": "民众支持锁定高位持续8回合",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 25
+      },
+      "cost": "知识分子忠诚永久下降",
+      "costEffects": {
+        "intellectuals": -20
+      }
+    }
+  ],
+  "historicalBaggage": "集体化创伤——农村地区隐藏不满值持续累积，农业产出降低",
+  "baggageEffects": {
+    "economy": -10,
+    "publicSupport": -5
+  },
+  "obsession": "让这个国家在你死后依然按照你的路线运转",
+  "difficulty": 4,
+  "quote": "一个人的死是悲剧，一百万人的死是统计数字。",
+  "eventChain": [
+    {
+      "id": "stalin_collectivization",
+      "title": "集体化噩梦",
+      "triggerRound": 1,
+      "description": "农民反抗征粮，选择镇压还是妥协"
+    },
+    {
+      "id": "stalin_tukhachevsky",
+      "title": "图哈切夫斯基案",
+      "triggerRound": 3,
+      "description": "军方高层疑似密谋，清洗还是信任"
+    },
+    {
+      "id": "stalin_stalingrad",
+      "title": "斯大林格勒",
+      "triggerRound": 5,
+      "description": "战役胜利后如何处置功高震主的将军"
+    },
+    {
+      "id": "stalin_doctors",
+      "title": "医生案件",
+      "triggerRound": 7,
+      "description": "举报医生密谋毒杀你，真相随机"
+    },
+    {
+      "id": "stalin_successor",
+      "title": "继承人问题",
+      "triggerRound": 9,
+      "description": "谁来接班？每个选项都有风险"
+    }
+  ]
+}

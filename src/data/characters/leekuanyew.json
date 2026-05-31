@@ -1,0 +1,95 @@
+{
+  "id": "leekuanyew",
+  "name": "李光耀",
+  "country": "新加坡",
+  "era": "1959-1990",
+  "rulingStyle": "贤能威权",
+  "rulingStyleDescription": "高效治理+严格社会控制。经济增长极快但个人自由受限。用精英主义维持统治合法性。",
+  "skills": [
+    {
+      "id": "lky_meritocracy",
+      "name": "精英治理",
+      "description": "官僚效率大幅提升，腐败下降",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "bureaucraticEfficiency": 25,
+        "economy": 15
+      },
+      "cost": "民众自主性下降，社会僵化",
+      "costEffects": {
+        "publicSupport": -10
+      }
+    },
+    {
+      "id": "lky_caning",
+      "name": "鞭刑威慑",
+      "description": "治安大幅提升，犯罪率极低",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "informationControl": 15,
+        "publicSupport": 5
+      },
+      "cost": "国际人权批评，游客减少",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "lky_cpf",
+      "name": "公积金制度",
+      "description": "经济稳定，储蓄率高",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 15,
+        "publicSupport": 5
+      },
+      "cost": "政府控制个人财务，灵活性低",
+      "costEffects": {
+        "intellectuals": -5
+      }
+    }
+  ],
+  "historicalBaggage": "小国没有犯错的余地——任何决策失误的影响被放大3倍",
+  "baggageEffects": {},
+  "obsession": "证明'亚洲价值观'比西方民主更优越",
+  "difficulty": 2,
+  "quote": "我不关心人们是否喜欢我，我只关心他们是否遵守规则。",
+  "eventChain": [
+    {
+      "id": "lky_separation",
+      "title": "合并与分离",
+      "triggerRound": 1,
+      "description": "从马来西亚独立"
+    },
+    {
+      "id": "lky_speak",
+      "title": "华语运动",
+      "triggerRound": 3,
+      "description": "推广华语，压制方言"
+    },
+    {
+      "id": "lky_hdb",
+      "title": "组屋计划",
+      "triggerRound": 5,
+      "description": "公共住房解决居住问题"
+    },
+    {
+      "id": "lky_values",
+      "title": "亚洲价值观",
+      "triggerRound": 7,
+      "description": "与西方的人权辩论"
+    },
+    {
+      "id": "lky_handover",
+      "title": "交班",
+      "triggerRound": 9,
+      "description": "培养接班人"
+    }
+  ]
+}

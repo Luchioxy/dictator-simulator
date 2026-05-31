@@ -1,0 +1,97 @@
+{
+  "id": "mugabe",
+  "name": "穆加贝",
+  "country": "津巴布韦",
+  "era": "1980-2017",
+  "rulingStyle": "从解放者到暴君",
+  "rulingStyleDescription": "初期声望极高，但逐渐滑向独裁。土地问题是核心矛盾，处理方式决定一切。经济持续恶化但拒绝承认。",
+  "skills": [
+    {
+      "id": "mugabe_land",
+      "name": "土地改革",
+      "description": "没收白人农场分配给支持者，短期民众支持大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "publicSupport": 25
+      },
+      "cost": "农业崩溃，粮食危机",
+      "costEffects": {
+        "economy": -30,
+        "foreignCapital": -20
+      }
+    },
+    {
+      "id": "mugabe_narrative",
+      "name": "反殖民叙事",
+      "description": "用殖民历史转移国内矛盾",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 10,
+        "militaryLoyalty": 5
+      },
+      "cost": "实际问题被掩盖，恶化加速",
+      "costEffects": {
+        "bureaucraticEfficiency": -5
+      }
+    },
+    {
+      "id": "mugabe_veterans",
+      "name": "老兵联盟",
+      "description": "退伍军人支持和社会稳定提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryLoyalty": 15,
+        "publicSupport": 10
+      },
+      "cost": "老兵要求越来越多资源",
+      "costEffects": {
+        "economy": -10
+      }
+    }
+  ],
+  "historicalBaggage": "经济持续恶化——每5回合通胀上升，但官方报告永远是'增长'",
+  "baggageEffects": {
+    "economy": -10
+  },
+  "obsession": "执政到100岁，永不放弃权力",
+  "difficulty": 4,
+  "quote": "只有上帝能让我下台。",
+  "eventChain": [
+    {
+      "id": "mugabe_independence",
+      "title": "独立日",
+      "triggerRound": 1,
+      "description": "从英雄到统治者的转变"
+    },
+    {
+      "id": "mugabe_matabele",
+      "title": "马塔贝莱兰屠杀",
+      "triggerRound": 3,
+      "description": "镇压反对派部族"
+    },
+    {
+      "id": "mugabe_invasion",
+      "title": "土地入侵",
+      "triggerRound": 5,
+      "description": "白人农场被强占"
+    },
+    {
+      "id": "mugabe_hyperinflation",
+      "title": "恶性通胀",
+      "triggerRound": 7,
+      "description": "经济崩溃，印钞机开动"
+    },
+    {
+      "id": "mugabe_coup",
+      "title": "军事政变",
+      "triggerRound": 9,
+      "description": "最终被自己人推翻"
+    }
+  ]
+}

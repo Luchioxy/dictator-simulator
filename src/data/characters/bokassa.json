@@ -1,0 +1,96 @@
+{
+  "id": "bokassa",
+  "name": "博卡萨",
+  "country": "中非",
+  "era": "1966-1979",
+  "rulingStyle": "皇帝梦",
+  "rulingStyleDescription": "花巨资给自己加冕，个人虚荣驱动决策。模仿拿破仑，但资源有限。极度奢侈与极度贫困并存。",
+  "skills": [
+    {
+      "id": "bokassa_coronation",
+      "name": "加冕典礼",
+      "description": "耗空国库举办奢华典礼",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "internationalPrestige": -20
+      },
+      "cost": "国库大幅消耗，国际声望暴跌",
+      "costEffects": {
+        "economy": -40
+      }
+    },
+    {
+      "id": "bokassa_napoleon",
+      "name": "拿破仑情结",
+      "description": "模仿法国帝国制度",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "informationControl": 10
+      },
+      "cost": "成本高效果差，实际效率下降",
+      "costEffects": {
+        "economy": -10,
+        "bureaucraticEfficiency": -10
+      }
+    },
+    {
+      "id": "bokassa_diamonds",
+      "name": "钻石外交",
+      "description": "用钻石贿赂外国领袖",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 10,
+        "foreignCapital": 10
+      },
+      "cost": "国家资源流失，长期被利用",
+      "costEffects": {
+        "economy": -10
+      }
+    }
+  ],
+  "historicalBaggage": "极度虚荣——每5回合触发一次'奢侈需求'，不满足则权力感下降",
+  "baggageEffects": {
+    "economy": -10
+  },
+  "obsession": "让全世界都记住你的名字",
+  "difficulty": 3,
+  "quote": "我是拿破仑的继承人。",
+  "eventChain": [
+    {
+      "id": "bokassa_empire",
+      "title": "帝国宣言",
+      "triggerRound": 1,
+      "description": "把共和国改成帝国"
+    },
+    {
+      "id": "bokassa_crown",
+      "title": "加冕典礼",
+      "triggerRound": 3,
+      "description": "比英国女王还奢华的加冕"
+    },
+    {
+      "id": "bokassa_students",
+      "title": "学生抗议",
+      "triggerRound": 5,
+      "description": "镇压学生，手段残忍"
+    },
+    {
+      "id": "bokassa_france",
+      "title": "法国抛弃",
+      "triggerRound": 7,
+      "description": "前宗主国不再支持"
+    },
+    {
+      "id": "bokassa_trial",
+      "title": "审判",
+      "triggerRound": 9,
+      "description": "被推翻后受审"
+    }
+  ]
+}

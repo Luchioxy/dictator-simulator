@@ -1,0 +1,98 @@
+{
+  "id": "shah",
+  "name": "巴列维",
+  "country": "伊朗",
+  "era": "1941-1979",
+  "rulingStyle": "西化改革者",
+  "rulingStyleDescription": "经济现代化+但传统势力愤怒。石油收入让决策者产生幻觉。秘密警察高效但制造大量敌人。",
+  "skills": [
+    {
+      "id": "shah_white",
+      "name": "白色革命",
+      "description": "土地改革和工业化，GDP大幅提升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 20,
+        "foreignCapital": 15
+      },
+      "cost": "宗教势力愤怒，农村传统被打破",
+      "costEffects": {
+        "religiousForces": -25,
+        "publicSupport": -10
+      }
+    },
+    {
+      "id": "shah_savak",
+      "name": "SAVAK",
+      "description": "秘密警察效率大幅提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "secretPolice": 20,
+        "informationControl": 15
+      },
+      "cost": "制造大量地下反对派，仇恨累积",
+      "costEffects": {
+        "intellectuals": -15,
+        "publicSupport": -10
+      }
+    },
+    {
+      "id": "shah_oil",
+      "name": "石油美元",
+      "description": "石油收入翻倍，国库充盈",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 20
+      },
+      "cost": "经济依赖石油，通胀上升",
+      "costEffects": {
+        "bureaucraticEfficiency": -5
+      }
+    }
+  ],
+  "historicalBaggage": "靠政变复位——合法性薄弱，CIA阴影永远存在",
+  "baggageEffects": {
+    "publicSupport": -10
+  },
+  "obsession": "让伊朗成为'第五大世界强国'",
+  "difficulty": 4,
+  "quote": "波斯的荣光将在我手中复兴。",
+  "eventChain": [
+    {
+      "id": "shah_cia",
+      "title": "CIA政变",
+      "triggerRound": 1,
+      "description": "在美国支持下复位，代价是什么"
+    },
+    {
+      "id": "shah_reform",
+      "title": "白色革命",
+      "triggerRound": 3,
+      "description": "推行现代化改革，宗教势力反弹"
+    },
+    {
+      "id": "shah_crisis",
+      "title": "石油危机",
+      "triggerRound": 5,
+      "description": "石油收入暴涨，但管理不善"
+    },
+    {
+      "id": "shah_khomeini",
+      "title": "霍梅尼来信",
+      "triggerRound": 7,
+      "description": "宗教领袖的挑战"
+    },
+    {
+      "id": "shah_revolution",
+      "title": "伊斯兰革命",
+      "triggerRound": 9,
+      "description": "全民起义，军队态度关键"
+    }
+  ]
+}

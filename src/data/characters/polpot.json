@@ -1,0 +1,100 @@
+{
+  "id": "polpot",
+  "name": "波尔布特",
+  "country": "柬埔寨",
+  "era": "1975-1979",
+  "rulingStyle": "极端乌托邦",
+  "rulingStyleDescription": "彻底消灭城市和知识分子，回归农业原始社会。所有现代经济指标重置为零。人口锐减但'纯净社会'指数上升。",
+  "skills": [
+    {
+      "id": "polpot_year0",
+      "name": "Year Zero",
+      "description": "重置所有经济数据为零，从头开始",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "economy": -50,
+        "informationControl": 30
+      },
+      "cost": "人口锐减，国际社会全面敌对",
+      "costEffects": {
+        "publicSupport": -40,
+        "foreignCapital": -40,
+        "internationalPrestige": -40
+      }
+    },
+    {
+      "id": "polpot_angka",
+      "name": "安卡之眼",
+      "description": "全民监控，反对率降到零",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "secretPolice": 25,
+        "informationControl": 20
+      },
+      "cost": "连监控者也被监控，人才全部流失",
+      "costEffects": {
+        "intellectuals": -20,
+        "bureaucraticEfficiency": -15
+      }
+    },
+    {
+      "id": "polpot_farm",
+      "name": "集体农场",
+      "description": "农业产出理论上提升",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 5
+      },
+      "cost": "实际产出下降，饥荒风险增加",
+      "costEffects": {
+        "publicSupport": -15
+      }
+    }
+  ],
+  "historicalBaggage": "人口锐减，国际社会全面敌对——几乎不可能获得外援",
+  "baggageEffects": {
+    "foreignCapital": -30,
+    "internationalPrestige": -20
+  },
+  "obsession": "创造一个没有阶级的纯净社会",
+  "difficulty": 5,
+  "quote": "只要你还留着一个人，问题就还在。",
+  "eventChain": [
+    {
+      "id": "polpot_evacuate",
+      "title": "空城行动",
+      "triggerRound": 1,
+      "description": "强制疏散金边，选择执行方式"
+    },
+    {
+      "id": "polpot_s21",
+      "title": "S-21监狱",
+      "triggerRound": 3,
+      "description": "审讯系统运作，信任谁"
+    },
+    {
+      "id": "polpot_vietnam",
+      "title": "越南边境",
+      "triggerRound": 5,
+      "description": "与越南冲突升级"
+    },
+    {
+      "id": "polpot_purge",
+      "title": "党内清洗",
+      "triggerRound": 7,
+      "description": "怀疑身边所有人"
+    },
+    {
+      "id": "polpot_invasion",
+      "title": "越南入侵",
+      "triggerRound": 9,
+      "description": "最终崩溃"
+    }
+  ]
+}

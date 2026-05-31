@@ -1,0 +1,99 @@
+{
+  "id": "hitler",
+  "name": "阿道夫·希特勒",
+  "country": "德国",
+  "era": "1933-1945",
+  "rulingStyle": "狂热独裁",
+  "rulingStyleDescription": "初始支持率极高（经济复苏+民族主义），但决策越来越脱离现实。亲自干预军事指挥，前线效率-20%。种族政策导致人才流失，长期代价巨大。",
+  "skills": [
+    {
+      "id": "hit_blitz",
+      "name": "闪电战",
+      "description": "军事扩张速度大幅提升，初期战果辉煌",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryStrength": 25,
+        "militaryLoyalty": 15
+      },
+      "cost": "战线越拉越长，后期补给崩溃",
+      "costEffects": {
+        "economy": -15
+      }
+    },
+    {
+      "id": "hit_cult",
+      "name": "个人崇拜",
+      "description": "民众狂热锁定极高",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 25,
+        "informationControl": 20
+      },
+      "cost": "周围人不敢说真话，信息严重失真",
+      "costEffects": {
+        "bureaucraticEfficiency": -15
+      }
+    },
+    {
+      "id": "hit_final",
+      "name": "最终方案",
+      "description": "清除'不受欢迎群体'，短期资源增加",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "secretPolice": 20,
+        "informationControl": 15
+      },
+      "cost": "人才流失严重，国际永久敌对，道德债务无法偿还",
+      "costEffects": {
+        "intellectuals": -40,
+        "internationalPrestige": -30,
+        "foreignCapital": -25
+      }
+    }
+  ],
+  "historicalBaggage": "经济复苏靠军事开支——和平时期经济会崩溃，必须不断扩张",
+  "baggageEffects": {
+    "economy": -10
+  },
+  "obsession": "建立'千年帝国'",
+  "difficulty": 5,
+  "quote": "如果撒一个弥天大谎，人们反而更容易相信。",
+  "eventChain": [
+    {
+      "id": "hit_enabling",
+      "title": "授权法案",
+      "triggerRound": 1,
+      "description": "通过合法手段获取独裁权力"
+    },
+    {
+      "id": "hit_rhineland",
+      "title": "莱茵兰冒险",
+      "triggerRound": 3,
+      "description": "军事赌博，西方默认"
+    },
+    {
+      "id": "hit_munich",
+      "title": "慕尼黑协定",
+      "triggerRound": 5,
+      "description": "绥靖政策的甜头"
+    },
+    {
+      "id": "hit_barbarossa",
+      "title": "入侵苏联",
+      "triggerRound": 7,
+      "description": "战线过长，将军们反对但你坚持"
+    },
+    {
+      "id": "hit_bunker",
+      "title": "地堡",
+      "triggerRound": 9,
+      "description": "最终崩溃，帝国覆灭"
+    }
+  ]
+}

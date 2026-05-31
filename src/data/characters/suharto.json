@@ -1,0 +1,96 @@
+{
+  "id": "suharto",
+  "name": "苏哈托",
+  "country": "印尼",
+  "era": "1967-1998",
+  "rulingStyle": "新秩序",
+  "rulingStyleDescription": "用经济稳定换取政治服从，GDP增长+35%。腐败指数永久上升，但短期看不出问题。军方深度介入经济，效率高但寻租严重。",
+  "skills": [
+    {
+      "id": "suharto_anticomm",
+      "name": "反共清洗",
+      "description": "消灭左翼势力，西方支持大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 20,
+        "internationalPrestige": 15
+      },
+      "cost": "数千失踪者阴影，永久道德债务",
+      "costEffects": {
+        "publicSupport": -20,
+        "intellectuals": -25
+      }
+    },
+    {
+      "id": "suharto_crony",
+      "name": "裙带资本主义",
+      "description": "家族企业垄断关键行业，收入增加",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 15
+      },
+      "cost": "经济结构畸形，创新能力下降",
+      "costEffects": {
+        "bureaucraticEfficiency": -10
+      }
+    },
+    {
+      "id": "suharto_asean",
+      "name": "东盟领袖",
+      "description": "区域外交和国际声望提升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 15
+      },
+      "cost": "需要让步部分主权",
+      "costEffects": {
+        "informationControl": -5
+      }
+    }
+  ],
+  "historicalBaggage": "靠屠杀上台——暗处有数不清的冤魂，每隔一段时间触发'幽灵'事件",
+  "baggageEffects": {
+    "publicSupport": -5
+  },
+  "obsession": "执政超过30年，成为'国父'",
+  "difficulty": 3,
+  "quote": "稳定是一切发展的基础。",
+  "eventChain": [
+    {
+      "id": "suharto_30sept",
+      "title": "九三〇事件",
+      "triggerRound": 1,
+      "description": "如何处理共产党嫌疑人的大规模清洗"
+    },
+    {
+      "id": "suharto_timor",
+      "title": "东帝汶",
+      "triggerRound": 3,
+      "description": "兼并邻国，国际谴责但资源增加"
+    },
+    {
+      "id": "suharto_freeport",
+      "title": "自由港",
+      "triggerRound": 5,
+      "description": "美国矿业公司利益交换"
+    },
+    {
+      "id": "suharto_crisis",
+      "title": "1997金融危机",
+      "triggerRound": 7,
+      "description": "经济崩溃，IMF施压改革"
+    },
+    {
+      "id": "suharto_students",
+      "title": "学生起义",
+      "triggerRound": 9,
+      "description": "民主运动，军队态度关键"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "id": "mengistu",
+  "name": "门格斯图",
+  "country": "埃塞俄比亚",
+  "era": "1977-1991",
+  "rulingStyle": "红色恐怖",
+  "rulingStyleDescription": "用马克思主义包装军事独裁。苏联援助支撑一切，苏联解体就是末日。饥荒与军费并存。",
+  "skills": [
+    {
+      "id": "mengistu_red",
+      "name": "红色恐怖",
+      "description": "清除所有反对派，权力大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 20,
+        "secretPolice": 20
+      },
+      "cost": "人才流失严重，国际孤立",
+      "costEffects": {
+        "intellectuals": -30,
+        "internationalPrestige": -20
+      }
+    },
+    {
+      "id": "mengistu_ussr",
+      "name": "古巴/苏联援助",
+      "description": "获得军事支持",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryStrength": 15,
+        "economy": 10
+      },
+      "cost": "被绑定阵营，失去外交灵活性",
+      "costEffects": {
+        "internationalPrestige": -5
+      }
+    },
+    {
+      "id": "mengistu_collective",
+      "name": "集体化",
+      "description": "农业集体化，理论上效率提升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 5
+      },
+      "cost": "实际饥荒风险增加",
+      "costEffects": {
+        "publicSupport": -15
+      }
+    }
+  ],
+  "historicalBaggage": "靠屠杀上台——饥荒持续但优先军费，每10回合触发'饥荒危机'",
+  "baggageEffects": {
+    "publicSupport": -10,
+    "economy": -10
+  },
+  "obsession": "在非洲传播共产主义",
+  "difficulty": 4,
+  "quote": "革命不是请客吃饭。",
+  "eventChain": [
+    {
+      "id": "mengistu_terror",
+      "title": "红色恐怖",
+      "triggerRound": 1,
+      "description": "大规模清除前政权支持者"
+    },
+    {
+      "id": "mengistu_eritrea",
+      "title": "厄立特里亚战争",
+      "triggerRound": 3,
+      "description": "分离主义运动"
+    },
+    {
+      "id": "mengistu_famine",
+      "title": "饥荒",
+      "triggerRound": 5,
+      "description": "大饥荒，选择军费还是救济"
+    },
+    {
+      "id": "mengistu_ussr_fall",
+      "title": "苏联解体",
+      "triggerRound": 7,
+      "description": "援助断绝，如何应对"
+    },
+    {
+      "id": "mengistu_flee",
+      "title": "门格斯图逃亡",
+      "triggerRound": 9,
+      "description": "最终崩溃"
+    }
+  ]
+}

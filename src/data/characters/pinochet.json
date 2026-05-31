@@ -1,0 +1,96 @@
+{
+  "id": "pinochet",
+  "name": "皮诺切特",
+  "country": "智利",
+  "era": "1973-1990",
+  "rulingStyle": "经济自由+政治恐怖",
+  "rulingStyleDescription": "用芝加哥学派改革经济，GDP增长+。用军靴踩政治，人权记录极差。经济改革效果有争议。",
+  "skills": [
+    {
+      "id": "pinch_chicago",
+      "name": "芝加哥男孩",
+      "description": "引入自由市场经济学家，GDP大幅提升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 20,
+        "foreignCapital": 15
+      },
+      "cost": "贫富差距拉大，社会不满累积",
+      "costEffects": {
+        "publicSupport": -15,
+        "intellectuals": -10
+      }
+    },
+    {
+      "id": "pinch_flight",
+      "name": "死亡飞行",
+      "description": "镇压效率极高",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "secretPolice": 20,
+        "militaryLoyalty": 15
+      },
+      "cost": "永久道德债务，国际左翼永久敌对",
+      "costEffects": {
+        "internationalPrestige": -25,
+        "intellectuals": -25
+      }
+    },
+    {
+      "id": "pinch_plebiscite",
+      "name": "公投续命",
+      "description": "用投票续任期，结果不可预测",
+      "cooldown": 20,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 10
+      },
+      "cost": "50%成功续命，50%被迫下台",
+      "costEffects": {}
+    }
+  ],
+  "historicalBaggage": "靠推翻民选总统上台——国际左翼永久敌对，每逢9月11日触发事件",
+  "baggageEffects": {
+    "internationalPrestige": -10
+  },
+  "obsession": "让智利成为'南美经济奇迹'",
+  "difficulty": 3,
+  "quote": "我不是独裁者，我是国家的守护者。",
+  "eventChain": [
+    {
+      "id": "pinch_911",
+      "title": "九一一",
+      "triggerRound": 1,
+      "description": "军事政变推翻阿连德"
+    },
+    {
+      "id": "pinch_boys",
+      "title": "芝加哥男孩",
+      "triggerRound": 3,
+      "description": "经济改革团队进驻"
+    },
+    {
+      "id": "pinch_death",
+      "title": "死亡飞行",
+      "triggerRound": 5,
+      "description": "消灭反对派的方式"
+    },
+    {
+      "id": "pinch_carlos",
+      "title": "卡雷拉大街",
+      "triggerRound": 7,
+      "description": "暗杀未遂，加强安保"
+    },
+    {
+      "id": "pinch_1988",
+      "title": "1988公投",
+      "triggerRound": 9,
+      "description": "是否继续执政，民意博弈"
+    }
+  ]
+}

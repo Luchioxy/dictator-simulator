@@ -1,0 +1,98 @@
+{
+  "id": "stroessner",
+  "name": "斯特罗斯纳",
+  "country": "巴拉圭",
+  "era": "1954-1989",
+  "rulingStyle": "永久戒严",
+  "rulingStyleDescription": "用'反共'换取西方默认。社会极度封闭，信息管控严格。与巴西关系密切。",
+  "skills": [
+    {
+      "id": "stroessner_green",
+      "name": "绿色地狱",
+      "description": "把国家变成南美最封闭的社会",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "informationControl": 20,
+        "secretPolice": 15
+      },
+      "cost": "稳定提升但落后加剧",
+      "costEffects": {
+        "economy": -15,
+        "intellectuals": -15
+      }
+    },
+    {
+      "id": "stroessner_nazi",
+      "name": "纳粹庇护所",
+      "description": "收留二战战犯换取技术和网络",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "secretPolice": 15,
+        "militaryStrength": 10
+      },
+      "cost": "国际声望暴跌但获得隐秘资源",
+      "costEffects": {
+        "internationalPrestige": -25
+      }
+    },
+    {
+      "id": "stroessner_anticomm",
+      "name": "反共牌",
+      "description": "用反恐叙事换取美国支持",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "foreignCapital": 10,
+        "militaryStrength": 5
+      },
+      "cost": "实际共产主义威胁被夸大",
+      "costEffects": {
+        "publicSupport": -5
+      }
+    }
+  ],
+  "historicalBaggage": "极度依赖美国支持——美国态度变化=生死变化",
+  "baggageEffects": {
+    "foreignCapital": -10
+  },
+  "obsession": "执政35年以上",
+  "difficulty": 2,
+  "quote": "没有我，巴拉圭什么都不是。",
+  "eventChain": [
+    {
+      "id": "stroessner_coup",
+      "title": "政变上台",
+      "triggerRound": 1,
+      "description": "军事政变建立统治"
+    },
+    {
+      "id": "stroessner_city",
+      "title": "斯特罗斯纳城",
+      "triggerRound": 3,
+      "description": "城市以你命名"
+    },
+    {
+      "id": "stroessner_brazil",
+      "title": "巴西协议",
+      "triggerRound": 5,
+      "description": "与巴西的水电站合作"
+    },
+    {
+      "id": "stroessner_nazis",
+      "title": "纳粹客人",
+      "triggerRound": 7,
+      "description": "庇护战犯的国际争议"
+    },
+    {
+      "id": "stroessner_overthrown",
+      "title": "被推翻",
+      "triggerRound": 9,
+      "description": "最终军事政变"
+    }
+  ]
+}

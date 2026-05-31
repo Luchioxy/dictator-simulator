@@ -1,0 +1,97 @@
+{
+  "id": "franco",
+  "name": "佛朗哥",
+  "country": "西班牙",
+  "era": "1939-1975",
+  "rulingStyle": "谨慎独裁",
+  "rulingStyleDescription": "不搞大规模扩张，专注内部稳定。在大国之间左右逢源但不冒险。社会压抑但经济缓慢增长。",
+  "skills": [
+    {
+      "id": "franco_civilwar",
+      "name": "内战胜利",
+      "description": "清除所有左翼反对派，权力大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 20,
+        "secretPolice": 15
+      },
+      "cost": "社会裂痕代代相传，每逢纪念日触发事件",
+      "costEffects": {
+        "publicSupport": -15,
+        "intellectuals": -20
+      }
+    },
+    {
+      "id": "franco_neutral",
+      "name": "中立外交",
+      "description": "在二战中保持中立，避免战争消耗",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 10
+      },
+      "cost": "两边都不信任你，战后援助减少",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "franco_church",
+      "name": "神圣同盟",
+      "description": "与天主教会结盟，社会稳定提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 10,
+        "informationControl": 10
+      },
+      "cost": "社会保守化，现代化受阻",
+      "costEffects": {
+        "intellectuals": -10
+      }
+    }
+  ],
+  "historicalBaggage": "靠内战上台——社会裂痕永远存在，每10回合触发'内战记忆'事件",
+  "baggageEffects": {
+    "publicSupport": -5
+  },
+  "obsession": "执政到死，平稳交班给君主制",
+  "difficulty": 2,
+  "quote": "我只对历史负责。",
+  "eventChain": [
+    {
+      "id": "franco_aftermath",
+      "title": "内战结束",
+      "triggerRound": 1,
+      "description": "如何处理战败者"
+    },
+    {
+      "id": "franco_blue",
+      "title": "蓝色师团",
+      "triggerRound": 3,
+      "description": "派兵参加东线，有限参与二战"
+    },
+    {
+      "id": "franco_marshall",
+      "title": "马歇尔计划",
+      "triggerRound": 5,
+      "description": "被排除在外，如何应对"
+    },
+    {
+      "id": "franco_basque",
+      "title": "巴斯克问题",
+      "triggerRound": 7,
+      "description": "分离主义运动"
+    },
+    {
+      "id": "franco_juan",
+      "title": "胡安·卡洛斯",
+      "triggerRound": 9,
+      "description": "培养君主制继承人"
+    }
+  ]
+}

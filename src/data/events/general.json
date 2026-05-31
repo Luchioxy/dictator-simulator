@@ -1,0 +1,587 @@
+[
+  {
+    "id": "military_budget",
+    "title": "将军们要求增加军费",
+    "text": "国防部长在晨会上递来一份报告。\"邻国在边境集结了三个师。\"他的眼神里有种奇怪的期待。",
+    "type": "daily",
+    "options": [
+      {
+        "text": "增加军费30%",
+        "effects": { "militaryLoyalty": 15, "economy": -10 },
+        "narrative": "将军们满意地离开了。财政部的人脸色很难看。下个月的预算会议上，财政部长递来的报告里多了几个红色数字。"
+      },
+      {
+        "text": "只增加10%",
+        "effects": { "militaryLoyalty": 5, "economy": -3 },
+        "narrative": "\"够买几辆新坦克了。\"将军们面无表情地接受了。你知道他们私下会议论什么。"
+      },
+      {
+        "text": "反驳将军",
+        "effects": { "militaryLoyalty": -20, "intellectuals": 5 },
+        "narrative": "\"我们的敌人不在边境，在国内。\"将军们面无表情地离开了会议室。当晚，秘密警察负责人打来电话：\"有几个军官在私下聚会。\""
+      },
+      {
+        "text": "假装没听见",
+        "effects": { "militaryLoyalty": -5 },
+        "narrative": "你低头看文件，国防部长站了一会儿，默默离开了。问题没有消失，只是被推迟了。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "邻国的威胁是真实的，我们需要更多预算。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "财政部长", "advisorRole": "财政", "text": "将军们每年都说同样的话，这是他们的惯用伎俩。", "suggestedOptionIndex": 2, "isHonest": true }
+    ],
+    "trigger": { "max": { "militaryLoyalty": 65 } },
+    "weight": 1.5
+  },
+  {
+    "id": "factory_strike",
+    "title": "钢铁厂罢工",
+    "text": "最大的钢铁厂工人罢工了。他们要求提高工资、改善工作条件。厂长打电话来求救，说生产已经停了三天。",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "派军队镇压",
+        "effects": { "publicSupport": -20, "militaryLoyalty": 5, "economy": 5 },
+        "narrative": "军队开进了工厂区。罢工结束了，工厂恢复了运转。但城外的墓地多了几座新坟，地铁里人们低着头不说话。"
+      },
+      {
+        "text": "同意加薪",
+        "effects": { "publicSupport": 15, "economy": -10 },
+        "narrative": "工人们欢呼了。其他工厂的工人也开始蠢蠢欲动。你侄子最近买了第三辆进口车。"
+      },
+      {
+        "text": "谈判拖延",
+        "effects": { "publicSupport": -5, "bureaucraticEfficiency": -5 },
+        "narrative": "你派了一个委员会去\"调查\"。委员会写了一份300页的报告，结论是\"需要进一步研究\"。罢工持续了两周。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "罢工背后有境外势力，必须强硬。", "suggestedOptionIndex": 0, "isHonest": false },
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "镇压会被国际媒体报道，对我们不利。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "economy": 55, "publicSupport": 60 } },
+    "weight": 1.2
+  },
+  {
+    "id": "university_protest",
+    "title": "大学生在广场聚集",
+    "text": "几百名大学生在首都广场聚集，举着标语要求\"民主\"和\"自由\"。电视台的人在直播，外国记者也在拍照。",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "驱散人群",
+        "effects": { "intellectuals": -25, "publicSupport": -10, "informationControl": 10 },
+        "narrative": "防暴警察用水枪和催泪弹驱散了学生。画面传遍了全世界。国内媒体播的是\"一小撮闹事者被依法处理\"。"
+      },
+      {
+        "text": "发表讲话安抚",
+        "effects": { "intellectuals": 5, "publicSupport": 5 },
+        "narrative": "你在电视上说\"年轻人的热情可以理解，但要通过正当渠道表达\"。学生们散去了一半，另一半开始讨论成立学生会。"
+      },
+      {
+        "text": "断网",
+        "effects": { "informationControl": 20, "intellectuals": -15, "foreignCapital": -10 },
+        "narrative": "全国互联网断了三天。学生找不到彼此，抗议平息了。但外国投资者开始重新评估在这个国家的布局。"
+      },
+      {
+        "text": "邀请学生代表对话",
+        "effects": { "intellectuals": 10, "publicSupport": 10, "informationControl": -5 },
+        "narrative": "你接见了三个学生领袖，认真听了他们的诉求，然后说\"我会考虑\"。他们回去后写了一篇文章说\"总统是愿意倾听的人\"。但你什么也没承诺。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "这些学生里有我们的线人，他们说幕后有人组织。", "suggestedOptionIndex": 0, "isHonest": false },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "强硬镇压会适得其反，不如表现出开明姿态。", "suggestedOptionIndex": 3, "isHonest": true }
+    ],
+    "trigger": { "max": { "intellectuals": 55 } },
+    "weight": 1
+  },
+  {
+    "id": "foreign_sanctions",
+    "title": "国际制裁",
+    "text": "联合国通过了一项针对你国家的制裁决议。理由是\"人权状况恶化\"。西方国家的大使们在投票后互相拥抱。",
+    "type": "international",
+    "options": [
+      {
+        "text": "强硬回应",
+        "effects": { "internationalPrestige": -15, "publicSupport": 10, "militaryLoyalty": 10 },
+        "narrative": "你在电视上怒斥\"帝国主义的阴谋\"。国内民众热血沸腾，将军们鼓掌。但进口商品的价格开始飞涨。"
+      },
+      {
+        "text": "低调应对",
+        "effects": { "internationalPrestige": -5, "publicSupport": -5 },
+        "narrative": "外交部发了一份\"表示遗憾\"的声明。国内报纸没怎么报道。人们该干嘛干嘛。"
+      },
+      {
+        "text": "寻求盟友支持",
+        "effects": { "internationalPrestige": -5, "foreignCapital": 10 },
+        "narrative": "你打电话给几个\"友好国家\"的领导人。有的接了电话，有的没接。最终你得到了一些口头支持和一笔贷款。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "我们不能示弱，但也要留有余地。", "suggestedOptionIndex": 1, "isHonest": true },
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "这是对我们主权的侵犯，必须强硬回应！", "suggestedOptionIndex": 0, "isHonest": true }
+    ],
+    "trigger": { "max": { "internationalPrestige": 50 } },
+    "weight": 1
+  },
+  {
+    "id": "corruption_scandal",
+    "title": "部长贪腐丑闻",
+    "text": "一家外国报纸曝光了你的工业部长在瑞士银行有巨额存款。国内媒体还没报道，但消息已经在网上传开了。",
+    "type": "power",
+    "options": [
+      {
+        "text": "立即撤职查办",
+        "effects": { "publicSupport": 10, "bureaucraticEfficiency": -5 },
+        "narrative": "工业部长被撤职了，电视直播了他被带走的画面。民众叫好，但其他部长们开始人人自危，办事效率明显下降。"
+      },
+      {
+        "text": "压下来",
+        "effects": { "publicSupport": -10, "informationControl": -5 },
+        "narrative": "你让宣传部把消息压下去了。国内媒体没报道，但网上到处都是。人们开始怀疑，是不是所有部长都这样。"
+      },
+      {
+        "text": "让他自己辞职",
+        "effects": { "publicSupport": 5, "bureaucraticEfficiency": -3 },
+        "narrative": "工业部长\"因健康原因\"辞职了。他保留了大部分财产。新上任的部长看起来很清廉，但你知道他只是更会藏。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "必须果断处理，否则民众会认为我们包庇腐败。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "工业部长知道太多，不能逼太紧。", "suggestedOptionIndex": 2, "isHonest": false }
+    ],
+    "trigger": { "max": { "bureaucraticEfficiency": 55 } },
+    "weight": 1
+  },
+  {
+    "id": "natural_disaster",
+    "title": "大地震",
+    "text": "凌晨三点，一场7.2级地震袭击了南部省份。初步估计数千人死亡，更多人无家可归。救援物资在哪里？",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "全力救援",
+        "effects": { "publicSupport": 20, "economy": -15 },
+        "narrative": "军队和救援队第一时间赶到。你亲自飞往灾区，电视画面里你满身泥土。民众感动了，但国库空了一大块。"
+      },
+      {
+        "text": "象征性援助",
+        "effects": { "publicSupport": -15, "economy": -3 },
+        "narrative": "你派了一支小队去\"慰问\"，拍了几张照片。灾区的人们在废墟里等待，等来的是几箱方便面和一面国旗。"
+      },
+      {
+        "text": "借机重建",
+        "effects": { "publicSupport": 10, "economy": -10, "bureaucraticEfficiency": 5 },
+        "narrative": "你宣布了一个\"灾区重建计划\"，实际上是借机让建筑公司——你侄子开的——拿到所有合同。灾区确实重建了，只是成本是市价的三倍。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "军队可以参与救援，这能提升军方形象。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "财政部长", "advisorRole": "财政", "text": "国库紧张，必须量力而行。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "weight": 0.8
+  },
+  {
+    "id": "coup_rumor",
+    "title": "政变传闻",
+    "text": "秘密警察报告：一群军官最近频繁聚会，讨论\"国家前途\"。可能是正常社交，也可能是在密谋政变。",
+    "type": "power",
+    "options": [
+      {
+        "text": "立即逮捕",
+        "effects": { "militaryLoyalty": -15, "secretPolice": 15 },
+        "narrative": "军官们在半夜被从家里拖走。审讯持续了三天，没有人承认任何事情。但将军们开始用奇怪的眼神看你。"
+      },
+      {
+        "text": "加强监视",
+        "effects": { "secretPolice": 10, "militaryLoyalty": -5 },
+        "narrative": "你让秘密警察加强对他们的监视。两周后报告说\"没有发现异常\"。你松了一口气，但没有放松警惕。"
+      },
+      {
+        "text": "假装不知道",
+        "effects": { "militaryLoyalty": 5 },
+        "narrative": "你选择相信将军们。也许他们真的只是在讨论国家大事。也许。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "宁可错杀一千，不可放过一个。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "将军们都是忠诚的，不要被谣言迷惑。", "suggestedOptionIndex": 2, "isHonest": false }
+    ],
+    "trigger": { "max": { "militaryLoyalty": 50 } },
+    "weight": 1.2
+  },
+  {
+    "id": "oil_discovery",
+    "title": "发现大油田",
+    "text": "地质勘探队在西部沙漠发现了大型油田。初步估计储量惊人。外国石油公司已经开始打探消息。",
+    "type": "daily",
+    "options": [
+      {
+        "text": "国有化开发",
+        "effects": { "economy": 20, "foreignCapital": -15, "bureaucraticEfficiency": -10 },
+        "narrative": "油田归国家所有。你成立了一个石油公司，由你表弟管理。石油收入进了国库……大部分。"
+      },
+      {
+        "text": "与外国公司合作",
+        "effects": { "economy": 15, "foreignCapital": 20, "internationalPrestige": 5 },
+        "narrative": "外国公司带来了技术和资金。油田开发很快，但利润的大头被他们拿走了。民众议论纷纷。"
+      },
+      {
+        "text": "暂缓开发",
+        "effects": { "economy": -5, "publicSupport": -5 },
+        "narrative": "你说\"要慎重研究\"。油田在那里，谁也拿不走。但民众期望落空了，他们以为会有免费汽油。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "财政部长", "advisorRole": "财政", "text": "这是天赐良机，必须尽快开发！", "suggestedOptionIndex": 1, "isHonest": true },
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "国有化会得罪西方，合作才能双赢。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "economy": 55 } },
+    "weight": 1
+  },
+  {
+    "id": "spy_scandal",
+    "title": "间谍曝光",
+    "text": "你的贴身秘书被发现是外国间谍。他已经工作了五年，接触过所有机密文件。",
+    "type": "power",
+    "options": [
+      {
+        "text": "秘密处决",
+        "effects": { "secretPolice": 15, "internationalPrestige": -10 },
+        "narrative": "秘书\"因车祸去世\"了。葬礼很低调。外国大使馆的人什么也没说，但你知道他们在想什么。"
+      },
+      {
+        "text": "公开审判",
+        "effects": { "publicSupport": 5, "internationalPrestige": -15, "informationControl": -10 },
+        "narrative": "秘书在电视上认罪，说他是\"帝国主义的走狗\"。民众震惊了。但也有人开始问：他是怎么通过审查的？"
+      },
+      {
+        "text": "反间利用",
+        "effects": { "secretPolice": 20, "informationControl": 10 },
+        "narrative": "你没有抓他，而是让他继续工作，但通过他传递假情报。这场间谍游戏变得更复杂了。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "必须严惩，否则人人效仿。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "公开审判可以杀鸡儆猴。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "secretPolice": 55 } },
+    "weight": 1
+  },
+  {
+    "id": "mother_call",
+    "title": "母亲的电话",
+    "text": "你母亲打电话来了。\"你最近瘦了没有？吃饭了吗？什么时候回来看看？\"她不知道你现在正在处理一场危机。",
+    "type": "personal",
+    "options": [
+      {
+        "text": "耐心聊天",
+        "effects": { "publicSupport": 3 },
+        "narrative": "你和母亲聊了半小时家常。挂了电话，你觉得稍微轻松了一点。秘书在外面急得团团转。"
+      },
+      {
+        "text": "说忙挂掉",
+        "effects": {},
+        "narrative": "你说\"妈我在开会\"就挂了。母亲叹了口气，给你的兄弟姐妹打了电话，说\"你哥/姐当了大官就不理人了\"。"
+      },
+      {
+        "text": "邀请她来首都",
+        "effects": { "publicSupport": 5 },
+        "narrative": "母亲来了，住在总统府。她每天给厨师提意见，抱怨暖气太热。但民众觉得你是个孝子。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "和母亲通话是人之常情，但别耽误正事。", "suggestedOptionIndex": 0, "isHonest": true }
+    ],
+    "weight": 0.8
+  },
+  {
+    "id": "statue_collapsed",
+    "title": "你的雕像倒塌了",
+    "text": "市中心那座你30米高的镀金雕像，因为底座偷工减料，在一阵大风中倒塌了。砸死了三个路过的请愿群众。",
+    "type": "absurd",
+    "options": [
+      {
+        "text": "重建一座更大的",
+        "effects": { "economy": -10, "publicSupport": -5 },
+        "narrative": "新雕像50米高，纯铜。民众私下议论：\"上次砸死人，这次要砸死多少？\""
+      },
+      {
+        "text": "低调处理",
+        "effects": { "publicSupport": 5 },
+        "narrative": "雕像被悄悄移走了，换了一个喷泉。意外的是，民众觉得你谦虚了，好感度上升。"
+      },
+      {
+        "text": "把责任推给建筑公司",
+        "effects": { "publicSupport": 5, "bureaucraticEfficiency": -5 },
+        "narrative": "建筑公司老板被逮捕了。他是你侄子的朋友。事情变得更复杂了。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "这是意外，不能怪总统。建筑公司必须负责。", "suggestedOptionIndex": 2, "isHonest": true },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "也许……我们可以不提雕像的事？", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "min": { "publicSupport": 30 } },
+    "weight": 0.7
+  },
+  {
+    "id": "translator_incident",
+    "title": "翻译闯祸了",
+    "text": "在联合国大会上，你的翻译把\"我们热爱和平\"翻译成了\"我们热爱炮弹\"。全场哗然。视频在网上疯传。",
+    "type": "absurd",
+    "options": [
+      {
+        "text": "开除翻译",
+        "effects": { "internationalPrestige": -5 },
+        "narrative": "翻译被开除了。但视频已经传遍了世界。你的国家成了网络迷因。"
+      },
+      {
+        "text": "自嘲化解",
+        "effects": { "internationalPrestige": 5, "publicSupport": 5 },
+        "narrative": "你在推特上发了一条：\"看来我需要一个更好的翻译，或者更好的炮弹。\"人们笑了。你意外获得了一批粉丝。"
+      },
+      {
+        "text": "否认一切",
+        "effects": { "internationalPrestige": -10, "informationControl": -5 },
+        "narrative": "你坚称翻译是正确的，是西方媒体篡改了视频。没有人相信你。国内的段子手们加班加点。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "这是翻译的错，不是我们的错。必须切割。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "自嘲是最好的公关，硬否认只会更糟。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "min": { "internationalPrestige": 30 } },
+    "weight": 0.7
+  },
+  {
+    "id": "health_check",
+    "title": "体检报告",
+    "text": "你的私人医生拿着体检报告，表情凝重。\"总统先生，您的血压和血糖都偏高。建议减少工作量，多休息。\"",
+    "type": "personal",
+    "options": [
+      {
+        "text": "听从建议",
+        "effects": { "bureaucraticEfficiency": -5 },
+        "narrative": "你开始每天下午休息两小时。工作效率下降了，但你觉得精神好了一些。副总统开始有了更多发言权。"
+      },
+      {
+        "text": "无视警告",
+        "effects": {},
+        "narrative": "你说\"我没病\"，继续工作。医生叹了口气，在报告上写\"总统健康状况良好\"。"
+      },
+      {
+        "text": "换一个医生",
+        "effects": {},
+        "narrative": "新医生的体检报告写的是\"总统身体非常健康，精力充沛\"。你很满意。旧医生去了一个偏远省份的诊所。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "您的健康是国家大事，不能忽视。", "suggestedOptionIndex": 0, "isHonest": true }
+    ],
+    "weight": 0.8
+  },
+  {
+    "id": "border_incident",
+    "title": "边境冲突",
+    "text": "邻国军队在边境开枪了，打死了两个你的士兵。邻国说是\"误射\"。你的将军们要求报复。",
+    "type": "international",
+    "options": [
+      {
+        "text": "对等报复",
+        "effects": { "militaryLoyalty": 15, "internationalPrestige": -10 },
+        "narrative": "你的军队越境打死了对方三个士兵。现在双方都在边境增兵。世界在看着。"
+      },
+      {
+        "text": "外交抗议",
+        "effects": { "internationalPrestige": -5, "militaryLoyalty": -10 },
+        "narrative": "外交部发了一份措辞强硬的抗议。邻国回复说\"深表遗憾\"。将军们很不满，觉得你软弱。"
+      },
+      {
+        "text": "升级冲突",
+        "effects": { "militaryLoyalty": 20, "economy": -20, "internationalPrestige": -20 },
+        "narrative": "你下令全面反击。战争持续了三个月，死了几千人，最后在联合国调停下停火。边境线没变，但你在国内的支持率上升了。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "必须报复！否则邻国会觉得我们好欺负！", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "战争的代价太大，外交解决更明智。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "militaryLoyalty": 60 } },
+    "weight": 1
+  },
+  {
+    "id": "currency_crisis",
+    "title": "货币暴跌",
+    "text": "你的货币一夜之间贬值了30%。民众排着长队在银行门口取钱。外汇储备告急。",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "实施外汇管制",
+        "effects": { "economy": 10, "foreignCapital": -20, "publicSupport": -10 },
+        "narrative": "你宣布禁止外汇交易。黑市汇率立刻翻了一倍。外国投资者连夜撤离。"
+      },
+      {
+        "text": "向国际货币基金组织求援",
+        "effects": { "economy": 15, "internationalPrestige": -10, "foreignCapital": 15 },
+        "narrative": "IMF同意贷款，但条件是削减补贴和国企改革。民众上街抗议\"卖国\"。"
+      },
+      {
+        "text": "电视讲话稳定民心",
+        "effects": { "publicSupport": 5, "economy": -5 },
+        "narrative": "你在电视上说\"经济基本面是好的\"。民众不太信，但至少没有挤兑。汇率继续缓慢下跌。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "财政部长", "advisorRole": "财政", "text": "必须立刻采取行动，否则经济会崩溃！", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "IMF的条件太苛刻，我们还有别的选择。", "suggestedOptionIndex": 2, "isHonest": false }
+    ],
+    "trigger": { "max": { "economy": 45 } },
+    "weight": 1.3
+  },
+  {
+    "id": "successor_dispute",
+    "title": "继承人之争",
+    "text": "你的两个儿子开始公开争夺继承权。大儿子控制了军方，二儿子拉拢了商界。家族聚餐变得火药味十足。",
+    "type": "power",
+    "options": [
+      {
+        "text": "扶持大儿子",
+        "effects": { "militaryLoyalty": 10, "successorPrep": 15, "foreignCapital": -10 },
+        "narrative": "大儿子被任命为副总统。将军们满意了，但商界开始暗中支持反对派。"
+      },
+      {
+        "text": "扶持二儿子",
+        "effects": { "foreignCapital": 10, "successorPrep": 15, "militaryLoyalty": -10 },
+        "narrative": "二儿子被任命为经济顾问。外国投资者高兴了，但将军们开始议论\"这个毛头小子懂什么\"。"
+      },
+      {
+        "text": "两个都不选",
+        "effects": { "successorPrep": -10, "bureaucraticEfficiency": -5 },
+        "narrative": "你说\"还不到时候\"。两个儿子都很失望，开始各自密谋。家族聚餐取消了。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "大儿子更可靠，军人出身值得信任。", "suggestedOptionIndex": 0, "isHonest": false },
+      { "advisorName": "财政部长", "advisorRole": "财政", "text": "二儿子有国际视野，能带领国家走向繁荣。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "successorPrep": 40 } },
+    "weight": 1
+  },
+  {
+    "id": "religious_conflict",
+    "title": "宗教冲突",
+    "text": "两个宗教派别在首都爆发了暴力冲突。清真寺和教堂都被砸了。死亡人数还在上升。",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "宣布戒严",
+        "effects": { "religiousForces": -15, "publicSupport": -10, "militaryLoyalty": 5 },
+        "narrative": "军队开进来了，冲突平息了。但两个宗教的领袖都指责你\"偏袒对方\"。"
+      },
+      {
+        "text": "召集宗教领袖谈判",
+        "effects": { "religiousForces": 10, "publicSupport": 5 },
+        "narrative": "你把两派领袖关在一间屋子里谈了六个小时。他们达成了一个模糊的\"和平协议\"。没人真的满意，但枪声停了。"
+      },
+      {
+        "text": "利用冲突",
+        "effects": { "religiousForces": -20, "secretPolice": 10, "informationControl": 5 },
+        "narrative": "你让秘密警察渗透两派，互相嫁祸。冲突升级了，但你获得了更多控制权。代价是更多的血。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "这是巩固权力的好机会，让两派互相消耗。", "suggestedOptionIndex": 2, "isHonest": false },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "宗教问题不能用武力解决，必须对话。", "suggestedOptionIndex": 1, "isHonest": true }
+    ],
+    "trigger": { "max": { "religiousForces": 45 } },
+    "weight": 1
+  },
+  {
+    "id": "pandemic",
+    "title": "瘟疫爆发",
+    "text": "一种不明病毒在南部城市爆发。医院人满为患，尸体堆积如山。世界卫生组织要求入境调查。",
+    "type": "crisis",
+    "options": [
+      {
+        "text": "全面封锁",
+        "effects": { "publicSupport": -15, "economy": -20, "informationControl": 15 },
+        "narrative": "你封锁了整座城市。人们被关在家里，食物靠军队配送。死亡率下降了，但经济停摆了。"
+      },
+      {
+        "text": "否认疫情",
+        "effects": { "publicSupport": -10, "internationalPrestige": -15 },
+        "narrative": "你说\"疫情是西方的阴谋\"。病毒继续传播。外国媒体天天头条批评你。"
+      },
+      {
+        "text": "接受国际援助",
+        "effects": { "internationalPrestige": 10, "foreignCapital": 10, "informationControl": -10 },
+        "narrative": "你允许外国医疗队入境。疫情得到了控制，但外国人在你的地盘上看到了太多不该看的东西。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "国防部长", "advisorRole": "国防", "text": "封锁是唯一有效的方法，军队可以执行。", "suggestedOptionIndex": 0, "isHonest": true },
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "承认疫情等于承认我们无能，必须否认。", "suggestedOptionIndex": 1, "isHonest": false }
+    ],
+    "trigger": { "max": { "economy": 50 } },
+    "weight": 0.8
+  },
+  {
+    "id": "ally_betrayal",
+    "title": "盟友背叛",
+    "text": "你最信任的盟友——邻国领导人——在联合国投票反对你。他的发言人说\"这是原则问题\"。你记得去年你还送了他一艘游艇。",
+    "type": "international",
+    "options": [
+      {
+        "text": "断交",
+        "effects": { "internationalPrestige": -10, "militaryLoyalty": 5, "economy": -10 },
+        "narrative": "你召回了大使，驱逐了对方的外交官。边境气氛骤然紧张。将军们说\"早就该这样了\"。"
+      },
+      {
+        "text": "忍下来",
+        "effects": { "internationalPrestige": -5, "militaryLoyalty": -5 },
+        "narrative": "你什么也没做。国内报纸批评你\"软弱\"。将军们在背后摇头。"
+      },
+      {
+        "text": "暗中报复",
+        "effects": { "secretPolice": 10, "internationalPrestige": -5 },
+        "narrative": "你让秘密警察在邻国制造了一些\"意外\"。一个月后，邻国领导人打来电话，语气缓和了很多。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "外交部长", "advisorRole": "外交", "text": "断交太冲动了，外交要留有余地。", "suggestedOptionIndex": 1, "isHonest": true },
+      { "advisorName": "秘密警察负责人", "advisorRole": "安全", "text": "背叛必须付出代价，但要做得干净。", "suggestedOptionIndex": 2, "isHonest": true }
+    ],
+    "trigger": { "max": { "internationalPrestige": 45 } },
+    "weight": 0.9
+  },
+  {
+    "id": "propaganda_failure",
+    "title": "宣传翻车",
+    "text": "宣传部精心制作的\"总统视察工厂\"视频在网上被群嘲——因为你视察的那家工厂三天前就倒闭了。评论区全是段子。",
+    "type": "absurd",
+    "options": [
+      {
+        "text": "删视频封号",
+        "effects": { "informationControl": 10, "publicSupport": -5, "intellectuals": -10 },
+        "narrative": "视频被删了，发段子的账号被封了。但截图已经传遍了。人们学会了用谐音和暗号交流。"
+      },
+      {
+        "text": "装作不知道",
+        "effects": { "publicSupport": -3 },
+        "narrative": "你假装什么也没发生。一周后，人们忘了这件事。但下次你的视频会被人仔细检查。"
+      },
+      {
+        "text": "开除宣传部长",
+        "effects": { "bureaucraticEfficiency": -5, "publicSupport": 5 },
+        "narrative": "宣传部长被换了。新部长更谨慎了，但也更不敢拍任何有创意的东西。"
+      }
+    ],
+    "advisorAdvice": [
+      { "advisorName": "宣传部长", "advisorRole": "宣传", "text": "这是小问题，不要过度反应。", "suggestedOptionIndex": 1, "isHonest": false },
+      { "advisorName": "总统府幕僚长", "advisorRole": "内政", "text": "这种低级错误不能容忍。", "suggestedOptionIndex": 2, "isHonest": true }
+    ],
+    "trigger": { "max": { "informationControl": 55 } },
+    "weight": 0.7
+  }
+]

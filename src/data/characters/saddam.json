@@ -1,0 +1,99 @@
+{
+  "id": "saddam",
+  "name": "萨达姆·侯赛因",
+  "country": "伊拉克",
+  "era": "1979-2003",
+  "rulingStyle": "部落平衡术",
+  "rulingStyleDescription": "在逊尼派、什叶派、库尔德人之间维持微妙平衡。石油收入支撑一切，油价波动直接影响稳定。家族控制安全机构，信任圈极小。",
+  "skills": [
+    {
+      "id": "saddam_chem",
+      "name": "化学武器威慑",
+      "description": "军事实力大幅提升，邻国恐惧",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryStrength": 20,
+        "militaryLoyalty": 15
+      },
+      "cost": "国际社会永久敌对，制裁加剧",
+      "costEffects": {
+        "internationalPrestige": -30,
+        "foreignCapital": -20
+      }
+    },
+    {
+      "id": "saddam_iran",
+      "name": "两伊战争",
+      "description": "转移国内矛盾，民族凝聚力提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "publicSupport": 15,
+        "militaryLoyalty": 10
+      },
+      "cost": "消耗国力，人口损失惨重",
+      "costEffects": {
+        "economy": -30,
+        "militaryStrength": -15
+      }
+    },
+    {
+      "id": "saddam_statue",
+      "name": "雕像建设",
+      "description": "每座雕像花费预算但民众忠诚提升",
+      "cooldown": 6,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 5,
+        "informationControl": 5
+      },
+      "cost": "预算消耗，实际效果递减",
+      "costEffects": {
+        "economy": -5
+      }
+    }
+  ],
+  "historicalBaggage": "靠清洗上台——身边所有人都可能是叛徒，每10回合触发'背叛疑云'",
+  "baggageEffects": {
+    "militaryLoyalty": -10
+  },
+  "obsession": "成为阿拉伯世界的领袖",
+  "difficulty": 4,
+  "quote": "有些人说话是因为有话要说，有些人说话是因为必须说。",
+  "eventChain": [
+    {
+      "id": "saddam_purge",
+      "title": "复兴党清洗",
+      "triggerRound": 1,
+      "description": "上台后大规模清除异己"
+    },
+    {
+      "id": "saddam_kuwait",
+      "title": "入侵科威特",
+      "triggerRound": 3,
+      "description": "冒险入侵邻国，国际反应"
+    },
+    {
+      "id": "saddam_storm",
+      "title": "沙漠风暴",
+      "triggerRound": 5,
+      "description": "美国干预，选择抵抗还是撤退"
+    },
+    {
+      "id": "saddam_oil",
+      "title": "石油换食品",
+      "triggerRound": 7,
+      "description": "制裁下的生存之道"
+    },
+    {
+      "id": "saddam_hole",
+      "title": "地洞",
+      "triggerRound": 9,
+      "description": "最终崩溃，被俘"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "gaddafi",
+  "name": "穆阿迈尔·卡扎菲",
+  "country": "利比亚",
+  "era": "1969-2011",
+  "rulingStyle": "革命永动机",
+  "rulingStyleDescription": "永远在'革命'，制度每隔几年彻底重置。没有正式政府职位，权力完全靠个人关系。决策风格高度不可预测。",
+  "skills": [
+    {
+      "id": "gaddafi_green",
+      "name": "绿色革命",
+      "description": "输出革命到邻国，某些地区声望上升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 15,
+        "militaryStrength": 10
+      },
+      "cost": "西方永久敌对，邻国关系恶化",
+      "costEffects": {
+        "foreignCapital": -20
+      }
+    },
+    {
+      "id": "gaddafi_tent",
+      "name": "帐篷外交",
+      "description": "在国际场合搞行为艺术，效果随机",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 10
+      },
+      "cost": "50%声望上升，50%被嘲笑",
+      "costEffects": {}
+    },
+    {
+      "id": "gaddafi_theory",
+      "name": "第三世界理论",
+      "description": "发明新意识形态，第三世界支持上升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 15,
+        "internationalPrestige": 10
+      },
+      "cost": "知识分子困惑，国内执行混乱",
+      "costEffects": {
+        "intellectuals": -15,
+        "bureaucraticEfficiency": -10
+      }
+    }
+  ],
+  "historicalBaggage": "没有正式政府职位——权力完全靠个人关系，任何关系破裂都是危机",
+  "baggageEffects": {
+    "bureaucraticEfficiency": -15
+  },
+  "obsession": "写一本超越所有经典的意识形态著作",
+  "difficulty": 5,
+  "quote": "我不是领袖，我是革命的象征。",
+  "eventChain": [
+    {
+      "id": "gaddafi_green_book",
+      "title": "绿色小册子",
+      "triggerRound": 1,
+      "description": "推行你的意识形态著作"
+    },
+    {
+      "id": "gaddafi_lockerbie",
+      "title": "洛克比空难",
+      "triggerRound": 3,
+      "description": "恐怖主义指控，选择负责还是否认"
+    },
+    {
+      "id": "gaddafi_africa",
+      "title": "非洲国王",
+      "triggerRound": 5,
+      "description": "自封非洲联盟主席"
+    },
+    {
+      "id": "gaddafi_spring",
+      "title": "阿拉伯之春",
+      "triggerRound": 7,
+      "description": "革命浪潮波及利比亚"
+    },
+    {
+      "id": "gaddafi_sirte",
+      "title": "苏尔特之死",
+      "triggerRound": 9,
+      "description": "最终结局"
+    }
+  ]
+}

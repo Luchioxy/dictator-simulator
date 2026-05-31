@@ -1,0 +1,99 @@
+{
+  "id": "park",
+  "name": "朴正熙",
+  "country": "韩国",
+  "era": "1961-1979",
+  "rulingStyle": "发展型独裁",
+  "rulingStyleDescription": "经济增长速度+40%，但民众政治权利被压制。可以指定'重点产业'获得额外增长，但其他产业被忽视。军方支持度初始高，但随经济增长民众期望上升。",
+  "skills": [
+    {
+      "id": "park_miracle",
+      "name": "汉江奇迹",
+      "description": "强制集中资源发展指定产业，GDP大幅增长",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 30,
+        "militaryStrength": 10
+      },
+      "cost": "贫富差距拉大，其他产业停滞",
+      "costEffects": {
+        "publicSupport": -15,
+        "intellectuals": -10
+      }
+    },
+    {
+      "id": "park_yushin",
+      "name": "维新体制",
+      "description": "修宪延长任期，权力大幅上升",
+      "cooldown": 20,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryLoyalty": 20,
+        "informationControl": 20
+      },
+      "cost": "触发大规模抗议，知识分子永久敌对",
+      "costEffects": {
+        "intellectuals": -30,
+        "publicSupport": -20
+      }
+    },
+    {
+      "id": "park_saemaul",
+      "name": "新村运动",
+      "description": "农村现代化，缩小城乡差距",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 15,
+        "economy": 10
+      },
+      "cost": "短期成本高，效果延迟显现",
+      "costEffects": {
+        "economy": -5
+      }
+    }
+  ],
+  "historicalBaggage": "靠政变上台，合法性永远被质疑——每逢选举年触发'合法性危机'事件",
+  "baggageEffects": {
+    "internationalPrestige": -10
+  },
+  "obsession": "让国家经济排名进入世界前十",
+  "difficulty": 3,
+  "quote": "让我们生活得好起来，哪怕一天也好。",
+  "eventChain": [
+    {
+      "id": "park_coup",
+      "title": "五一六政变",
+      "triggerRound": 1,
+      "description": "如何处理前总统，审判还是流放"
+    },
+    {
+      "id": "park_japan",
+      "title": "日韩条约",
+      "triggerRound": 3,
+      "description": "与日本建交获援助，但民众愤怒"
+    },
+    {
+      "id": "park_constitution",
+      "title": "维新宪法",
+      "triggerRound": 5,
+      "description": "修宪独裁化，镇压反对声音"
+    },
+    {
+      "id": "park_president",
+      "title": "朴总统阁下",
+      "triggerRound": 7,
+      "description": "个人崇拜膨胀，身边人开始说谎"
+    },
+    {
+      "id": "park_gungjung",
+      "title": "宫井洞",
+      "triggerRound": 9,
+      "description": "最终结局，被亲信刺杀"
+    }
+  ]
+}

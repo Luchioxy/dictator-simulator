@@ -1,0 +1,95 @@
+{
+  "id": "amin",
+  "name": "阿明",
+  "country": "乌干达",
+  "era": "1971-1979",
+  "rulingStyle": "荒诞暴君",
+  "rulingStyleDescription": "决策随机性+50%，但有些荒诞决策反而有效。个人魅力高但治国能力为零。恐惧统治但方式荒诞。",
+  "skills": [
+    {
+      "id": "amin_expel",
+      "name": "驱逐亚洲人",
+      "description": "没收亚裔财产分配给支持者，短期经济提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "publicSupport": 15,
+        "economy": 10
+      },
+      "cost": "长期经济崩溃，商业网络瓦解",
+      "costEffects": {
+        "economy": -25,
+        "foreignCapital": -20
+      }
+    },
+    {
+      "id": "amin_president",
+      "name": "自封终身总统",
+      "description": "权力大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 15,
+        "secretPolice": 10
+      },
+      "cost": "国际嘲笑，但国内恐惧增加",
+      "costEffects": {
+        "internationalPrestige": -15
+      }
+    },
+    {
+      "id": "amin_absurd",
+      "name": "荒诞决策",
+      "description": "随机效果，不可预测",
+      "cooldown": 6,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {},
+      "cost": "顾问困惑，效率下降",
+      "costEffects": {
+        "bureaucraticEfficiency": -5
+      }
+    }
+  ],
+  "historicalBaggage": "靠政变上台——没有治国能力但有表演天赋，决策效果高度随机",
+  "baggageEffects": {
+    "bureaucraticEfficiency": -15
+  },
+  "obsession": "获得英国女王的认可",
+  "difficulty": 5,
+  "quote": "我是非洲最英俊的总统。",
+  "eventChain": [
+    {
+      "id": "amin_general",
+      "title": "阿明将军",
+      "triggerRound": 1,
+      "description": "政变成功，如何对待前总统"
+    },
+    {
+      "id": "amin_bagpipes",
+      "title": "苏格兰风笛",
+      "triggerRound": 3,
+      "description": "要求英国女王嫁给你"
+    },
+    {
+      "id": "amin_entebbe",
+      "title": "恩德培突袭",
+      "triggerRound": 5,
+      "description": "以色列特种部队营救人质"
+    },
+    {
+      "id": "amin_cannibal",
+      "title": "吃人传言",
+      "triggerRound": 7,
+      "description": "国际丑闻，如何回应"
+    },
+    {
+      "id": "amin_saudi",
+      "title": "流亡沙特",
+      "triggerRound": 9,
+      "description": "最终崩溃，流亡海外"
+    }
+  ]
+}

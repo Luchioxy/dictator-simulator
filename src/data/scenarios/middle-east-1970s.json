@@ -1,0 +1,24 @@
+{
+  "id": "middle_east_1970s",
+  "name": "1970s 中东石油王国",
+  "description": "石油改变了这片沙漠，也改变了权力的游戏。部落、宗教、石油、冷战交织在一起，每个决策都可能引发连锁反应。",
+  "geography": "中东沙漠地带，石油资源丰富，战略位置重要",
+  "ideology": "威权君主制/军事独裁，世俗与宗教力量并存",
+  "historicalBurden": "殖民遗产、部落矛盾、巴以冲突、石油依赖",
+  "economy": "石油出口为主，经济结构单一，外汇收入波动大",
+  "era": "1970s",
+  "initialAttributes": {
+    "militaryLoyalty": 60,
+    "bureaucraticEfficiency": 50,
+    "secretPolice": 55,
+    "successorPrep": 30,
+    "publicSupport": 55,
+    "intellectuals": 35,
+    "religiousForces": 65,
+    "foreignCapital": 70,
+    "economy": 75,
+    "militaryStrength": 55,
+    "internationalPrestige": 50,
+    "informationControl": 60
+  }
+}

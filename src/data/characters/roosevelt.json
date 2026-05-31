@@ -1,0 +1,95 @@
+{
+  "id": "roosevelt",
+  "name": "罗斯福",
+  "country": "美国",
+  "era": "1933-1945",
+  "rulingStyle": "改革者魅力",
+  "rulingStyleDescription": "初始民众支持+25%，但每10回合下降10%。可以连续执政无任期限制，但每次连任触发'宪政争议'。外交技能效果+40%。",
+  "skills": [
+    {
+      "id": "fdr_fireside",
+      "name": "炉边谈话",
+      "description": "绕过媒体直接向民众喊话，支持提升",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 15,
+        "informationControl": 10
+      },
+      "cost": "官僚效率下降（被绕过不满）",
+      "costEffects": {
+        "bureaucraticEfficiency": -5
+      }
+    },
+    {
+      "id": "fdr_newdeal",
+      "name": "新政",
+      "description": "大规模社会改革，经济提升",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 20,
+        "publicSupport": 10
+      },
+      "cost": "企业界反对，短期经济波动",
+      "costEffects": {
+        "foreignCapital": -10
+      }
+    },
+    {
+      "id": "fdr_lend",
+      "name": "租借法案",
+      "description": "援助盟国，国际声望提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 20,
+        "militaryStrength": 10
+      },
+      "cost": "国内资源被分流，孤立主义者反对",
+      "costEffects": {
+        "economy": -10
+      }
+    }
+  ],
+  "historicalBaggage": "健康问题——每10回合触发'健康危机'，影响执政能力",
+  "baggageEffects": {},
+  "obsession": "打赢战争并建立新的世界秩序",
+  "difficulty": 2,
+  "quote": "我们唯一需要恐惧的，是恐惧本身。",
+  "eventChain": [
+    {
+      "id": "fdr_depression",
+      "title": "大萧条",
+      "triggerRound": 1,
+      "description": "经济危机中上任"
+    },
+    {
+      "id": "fdr_court",
+      "title": "新政争议",
+      "triggerRound": 3,
+      "description": "最高法院阻挠改革"
+    },
+    {
+      "id": "fdr_pearl",
+      "title": "珍珠港",
+      "triggerRound": 5,
+      "description": "战争爆发，全国动员"
+    },
+    {
+      "id": "fdr_yalta",
+      "title": "雅尔塔",
+      "triggerRound": 7,
+      "description": "与斯大林谈判"
+    },
+    {
+      "id": "fdr_warm_springs",
+      "title": "温泉去世",
+      "triggerRound": 9,
+      "description": "最终结局"
+    }
+  ]
+}

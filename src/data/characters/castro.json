@@ -1,0 +1,95 @@
+{
+  "id": "castro",
+  "name": "卡斯特罗",
+  "country": "古巴",
+  "era": "1959-2008",
+  "rulingStyle": "永不妥协",
+  "rulingStyleDescription": "美国制裁下维持独立。靠意志力和苏联援助存活。医疗和教育成就突出但经济受限。",
+  "skills": [
+    {
+      "id": "castro_bay",
+      "name": "猪湾胜利",
+      "description": "击退入侵，民族自豪感大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "publicSupport": 30,
+        "militaryLoyalty": 20
+      },
+      "cost": "美国敌对永久化",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "castro_ussr",
+      "name": "苏联糖爹",
+      "description": "获得稳定援助",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 15,
+        "militaryStrength": 10
+      },
+      "cost": "苏联解体后经济崩溃",
+      "costEffects": {}
+    },
+    {
+      "id": "castro_medical",
+      "name": "医疗外交",
+      "description": "用医生换国际声望",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 15
+      },
+      "cost": "国内医疗资源被分流",
+      "costEffects": {
+        "publicSupport": -5
+      }
+    }
+  ],
+  "historicalBaggage": "美国封锁——经济永远被限制，每10回合触发'制裁危机'",
+  "baggageEffects": {
+    "economy": -10,
+    "foreignCapital": -15
+  },
+  "obsession": "比美国活得久",
+  "difficulty": 3,
+  "quote": "历史将宣判我无罪。",
+  "eventChain": [
+    {
+      "id": "castro_revolution",
+      "title": "革命胜利",
+      "triggerRound": 1,
+      "description": "推翻巴蒂斯塔后如何建设"
+    },
+    {
+      "id": "castro_pigs",
+      "title": "猪湾入侵",
+      "triggerRound": 3,
+      "description": "美国支持的入侵"
+    },
+    {
+      "id": "castro_missile",
+      "title": "导弹危机",
+      "triggerRound": 5,
+      "description": "古巴导弹危机，核战边缘"
+    },
+    {
+      "id": "castro_special",
+      "title": "苏联解体",
+      "triggerRound": 7,
+      "description": "援助断绝，特殊时期"
+    },
+    {
+      "id": "castro_handover",
+      "title": "移交权力",
+      "triggerRound": 9,
+      "description": "把权力交给弟弟"
+    }
+  ]
+}

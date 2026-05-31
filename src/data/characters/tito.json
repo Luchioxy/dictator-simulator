@@ -1,0 +1,96 @@
+{
+  "id": "tito",
+  "name": "铁托",
+  "country": "南斯拉夫",
+  "era": "1945-1980",
+  "rulingStyle": "不结盟大师",
+  "rulingStyleDescription": "同时从美苏两边获得援助，国际声望+30。民族多元国家，每10回合爆发一次民族矛盾。可以在两大阵营间切换立场，但每次切换消耗外交信用。",
+  "skills": [
+    {
+      "id": "tito_balance",
+      "name": "平衡外交",
+      "description": "同时获得美苏援助，资源大幅增加",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "foreignCapital": 20,
+        "economy": 15
+      },
+      "cost": "下一回合必须选边站，得罪一方",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "tito_melting",
+      "name": "民族熔炉",
+      "description": "强制压制所有民族矛盾",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 15
+      },
+      "cost": "隐藏不满值累积，后期可能集体爆发",
+      "costEffects": {
+        "bureaucraticEfficiency": -10
+      }
+    },
+    {
+      "id": "tito_partisan",
+      "name": "游击队遗产",
+      "description": "军事实力和民众爱国心提升",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryStrength": 15,
+        "publicSupport": 10
+      },
+      "cost": "触发老兵请愿事件，需要分配资源安抚",
+      "costEffects": {
+        "economy": -8
+      }
+    }
+  ],
+  "historicalBaggage": "你死后国家会按民族分裂——每10回合民族紧张度上升",
+  "baggageEffects": {
+    "publicSupport": -5
+  },
+  "obsession": "在美苏之间走出第三条路，证明小国可以独立自主",
+  "difficulty": 3,
+  "quote": "我不怕任何人，只怕历史的审判。",
+  "eventChain": [
+    {
+      "id": "tito_stalin_letter",
+      "title": "斯大林的信",
+      "triggerRound": 1,
+      "description": "苏联施压，选择对抗还是妥协"
+    },
+    {
+      "id": "tito_adriatic",
+      "title": "亚得里亚海危机",
+      "triggerRound": 3,
+      "description": "与邻国领土争端"
+    },
+    {
+      "id": "tito_self_mgmt",
+      "title": "工人自治",
+      "triggerRound": 5,
+      "description": "推行经济自治实验，效果随机"
+    },
+    {
+      "id": "tito_summit",
+      "title": "不结盟峰会",
+      "triggerRound": 7,
+      "description": "主持第三世界领袖会议，外交博弈"
+    },
+    {
+      "id": "tito_successor",
+      "title": "继承人之争",
+      "triggerRound": 9,
+      "description": "多民族国家的继承难题"
+    }
+  ]
+}

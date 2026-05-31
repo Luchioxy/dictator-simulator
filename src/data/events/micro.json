@@ -1,0 +1,452 @@
+[
+  {
+    "id": "micro_cafeteria",
+    "title": "食堂的菜咸了",
+    "text": "今天的午餐太咸了。你没说什么，但厨师被换了。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "bureaucraticEfficiency": 2 }
+  },
+  {
+    "id": "micro_curtain",
+    "title": "新换的窗帘",
+    "text": "办公室换了一副新窗帘，深红色的。幕僚长说这叫\"权力的颜色\"。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_meeting_blocked",
+    "title": "秘书帮你挡了一个会",
+    "text": "\"总统先生，农业部长想汇报今年的粮食产量。\"你说改天吧。秘书记下了。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "bureaucraticEfficiency": -1 }
+  },
+  {
+    "id": "micro_gunfire",
+    "title": "城外传来枪声",
+    "text": "夜里传来几声枪响。秘书说是\"军事演习\"。你没追问。",
+    "type": "crisis",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": -2 },
+    "trigger": { "max": { "militaryLoyalty": 50 } }
+  },
+  {
+    "id": "micro_defector",
+    "title": "又一个异见人士跑了",
+    "text": "一个大学教授带着家人逃到了邻国。他在国外接受了采访，说了些不好听的话。",
+    "type": "crisis",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "intellectuals": -3, "internationalPrestige": -2 },
+    "trigger": { "max": { "informationControl": 50 } }
+  },
+  {
+    "id": "micro_stock_dip",
+    "title": "股市小跌",
+    "text": "股市跌了3%。分析师说是因为\"地缘政治不确定性\"。其实就是你昨天说了一句模棱两可的话。",
+    "type": "crisis",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "economy": -2, "foreignCapital": -2 }
+  },
+  {
+    "id": "micro_generals_whisper",
+    "title": "将军们在走廊窃窃私语",
+    "text": "你路过走廊，两个将军突然不说话了，冲你微笑。你点头走了过去。",
+    "type": "power",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "militaryLoyalty": -2 },
+    "trigger": { "max": { "militaryLoyalty": 55 } }
+  },
+  {
+    "id": "micro_chief_haircut",
+    "title": "幕僚长换了新发型",
+    "text": "幕僚长今天换了个新发型，看起来年轻了十岁。你忍不住多看了两眼。",
+    "type": "power",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_boring_report",
+    "title": "秘密警察的报告",
+    "text": "秘密警察送来一份300页的报告，标题是《关于近期社会舆情的综合分析》。你看了第一页就睡着了。",
+    "type": "power",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": 1 }
+  },
+  {
+    "id": "micro_congrats",
+    "title": "邻国发来贺电",
+    "text": "邻国领导人发来贺电，祝贺你\"执政周年\"。你都不记得自己上台多久了。",
+    "type": "international",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "internationalPrestige": 1 }
+  },
+  {
+    "id": "micro_un_resolution",
+    "title": "联合国又开会了",
+    "text": "联合国通过了一项关于你所在地区的决议。内容很模糊，没人真的在意。",
+    "type": "international",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "internationalPrestige": -1 }
+  },
+  {
+    "id": "micro_sharp_question",
+    "title": "外国记者的提问",
+    "text": "一个外国记者在新闻发布会上问了一个尖锐的问题。你的发言人说\"下一个问题\"。",
+    "type": "international",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "informationControl": -1, "internationalPrestige": -1 },
+    "trigger": { "max": { "informationControl": 60 } }
+  },
+  {
+    "id": "micro_statue_birds",
+    "title": "雕像被鸟占领了",
+    "text": "广场上你的雕像头顶住了一窝鸟。清洁工赶了三次都没用。你觉得这鸟挺有眼光。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 1 }
+  },
+  {
+    "id": "micro_tank_stall",
+    "title": "阅兵坦克熄火了",
+    "text": "阅兵式上，一辆坦克在你面前熄火了。驾驶员满头大汗地重新启动。你鼓了鼓掌。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "militaryLoyalty": -1, "publicSupport": 1 }
+  },
+  {
+    "id": "micro_typo",
+    "title": "公文里的错别字",
+    "text": "你签署的一份总统令里把\"国家安全\"打成了\"国家安静\"。没人敢说，但网上已经传开了。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 1, "informationControl": -1 }
+  },
+  {
+    "id": "micro_daughter_money",
+    "title": "女儿来要钱",
+    "text": "你女儿打电话来说要买一辆新车。\"爸，同学们都开保时捷。\"你说你开的是国产车。她挂了电话。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 1 }
+  },
+  {
+    "id": "micro_banned_book",
+    "title": "偷看了一本禁书",
+    "text": "深夜，你翻开了一本被自己禁止的小说。写得还不错。你把书藏在了床垫下面。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "intellectuals": 1 }
+  },
+  {
+    "id": "micro_insomnia",
+    "title": "失眠",
+    "text": "凌晨三点，你站在阳台上抽烟。城市很安静，灯光像星星。你想起了年轻时候的事。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_rain",
+    "title": "下雨了",
+    "text": "窗外下起了大雨。你取消了今天的行程，在办公室里看了一下午的雨。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_cat",
+    "title": "总统府的猫",
+    "text": "总统府的猫又抓了一只老鼠。秘书建议给它颁发\"国家安全贡献奖章\"。你没同意，但给它加了个鸡腿。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 2 }
+  },
+  {
+    "id": "micro_kids_snowball",
+    "title": "孩子们的雪球",
+    "text": "车队经过学校时，一个小孩朝你的车扔了个雪球。保镖要下车，你说算了。那孩子笑得很开心。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 2 }
+  },
+  {
+    "id": "micro_old_friend",
+    "title": "老同学来信",
+    "text": "你收到了一封老同学的信。\"还记得大学时我们一起喝啤酒的日子吗？\"你把信锁进了抽屉。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_bad_dream",
+    "title": "做了一个噩梦",
+    "text": "你梦到自己在空旷的宫殿里奔跑，怎么也找不到出口。醒来时枕头湿了一片。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": 1 }
+  },
+  {
+    "id": "micro_new_road",
+    "title": "新修的路塌了",
+    "text": "上个月刚剪彩的高速公路塌了一段。承包商是你侄子介绍的。新闻被压了下去。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "economy": -2, "bureaucraticEfficiency": -2 },
+    "trigger": { "max": { "bureaucraticEfficiency": 55 } }
+  },
+  {
+    "id": "micro_flowers",
+    "title": "有人送了花",
+    "text": "一个老太太在总统府门口等了三个小时，就为了送你一束自己种的向日葵。你让秘书收下了。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 3 }
+  },
+  {
+    "id": "micro_fake_news",
+    "title": "假新闻",
+    "text": "网上有人说你死了。你的发言人澄清了三次才有人信。你让宣传部查查是谁造的谣。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "informationControl": -2, "publicSupport": -1 }
+  },
+  {
+    "id": "micro_visiting_dignitary",
+    "title": "外国贵宾来访",
+    "text": "一个小国的总统来访问。你们握手拍照，互相吹捧了半小时。他走了之后你问秘书：这人是谁？",
+    "type": "international",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "internationalPrestige": 2 }
+  },
+  {
+    "id": "micro_leak",
+    "title": "内部消息泄露",
+    "text": "一份机密备忘录出现在了外国媒体上。秘密警察正在查是谁泄露的。你怀疑是有人故意的。",
+    "type": "power",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": -3, "informationControl": -3 },
+    "trigger": { "max": { "secretPolice": 50 } }
+  },
+  {
+    "id": "micro_birthday",
+    "title": "你的生日",
+    "text": "今天是你的生日。全国各地挂满了祝贺横幅。你收到了一个蛋糕，上面的蜡烛数量不对——秘书怕写错你的年龄。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 2 }
+  },
+  {
+    "id": "micro_tv_show",
+    "title": "电视节目",
+    "text": "晚间的国家电视台播了一部纪录片，讲的是你的\"光辉历程\"。你看了十分钟就换台了。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "informationControl": 2, "publicSupport": 1 }
+  },
+  {
+    "id": "micro_traffic_jam",
+    "title": "堵车了",
+    "text": "你的车队在路上堵了半小时。保镖说前面出了车祸。你第一次体会到普通人的烦恼。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_loyal_guard",
+    "title": "忠诚的卫兵",
+    "text": "你的贴身卫兵已经跟了你十二年了。今天下雨，他站在门外一动不动。你让他进来喝杯热茶。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": 2 }
+  },
+  {
+    "id": "micro_pet_lion",
+    "title": "宠物狮子跑了",
+    "text": "你养在花园里的狮子跑出来了，在总统府草坪上追孔雀。花了两个小时才抓回去。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 2 },
+    "trigger": { "min": { "economy": 40 } }
+  },
+  {
+    "id": "micro_propaganda_poster",
+    "title": "新海报",
+    "text": "宣传部设计了新海报，上面你被画成了超人形象。你觉得太过了，但没说什么。海报贴满了全国。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "informationControl": 2, "publicSupport": 1 }
+  },
+  {
+    "id": "micro_neighbor_dog",
+    "title": "邻居家的狗",
+    "text": "隔壁别墅的狗每天半夜叫。你让人去交涉，结果发现那是秘密警察局长的狗。你决定忍了。",
+    "type": "absurd",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": 1 }
+  },
+  {
+    "id": "micro_poet",
+    "title": "有人写诗赞美你",
+    "text": "一个诗人在报纸上发表了一首长诗赞美你。写得很肉麻，但你读了两遍。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "publicSupport": 2, "intellectuals": -1 }
+  },
+  {
+    "id": "micro_power_outage",
+    "title": "停电了",
+    "text": "总统府停了十分钟电。备用发电机启动了，但这十分钟里你想了很多。",
+    "type": "crisis",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "bureaucraticEfficiency": -2 },
+    "trigger": { "max": { "economy": 50 } }
+  },
+  {
+    "id": "micro_refugees",
+    "title": "边境来了难民",
+    "text": "邻国的一群难民跑到了你的地盘。红十字会来问你怎么办。你说\"先管饭\"。",
+    "type": "international",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "internationalPrestige": 3, "economy": -2 }
+  },
+  {
+    "id": "micro_memoirs",
+    "title": "有人要写你的传记",
+    "text": "一个作家申请为你写传记。你让秘书回复\"再等等\"。你还没想好要怎么写自己。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_shoes",
+    "title": "皮鞋磨脚",
+    "text": "你今天穿的皮鞋磨脚。一整天你都在忍着，假装若无其事。权力的代价。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_smuggler",
+    "title": "抓了个走私犯",
+    "text": "海关抓了一个走私犯，搜出了三大箱现金。走私犯说认识你的一个部长。你让人低调处理。",
+    "type": "power",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "economy": 2, "bureaucraticEfficiency": -1 },
+    "trigger": { "max": { "bureaucraticEfficiency": 50 } }
+  },
+  {
+    "id": "micro_speech_draft",
+    "title": "演讲稿写了八遍",
+    "text": "你的演讲稿被幕僚长改了八遍。最后一遍和第一遍几乎一样。你说\"就用第一版吧\"。",
+    "type": "daily",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "bureaucraticEfficiency": -1 }
+  },
+  {
+    "id": "micro_sunrise",
+    "title": "看了一次日出",
+    "text": "你凌晨醒来，站在窗前看了一个完整的日出。金色的光洒在宫殿的屋顶上。你想起了自己的故乡。",
+    "type": "personal",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": {}
+  },
+  {
+    "id": "micro_coup_attempt",
+    "title": "有人试图闯入",
+    "text": "一个醉汉试图翻过总统府的围墙，被卫兵抓住了。审讯后发现只是迷路了。但整个安全部紧张了一天。",
+    "type": "crisis",
+    "isMicro": true,
+    "options": [],
+    "advisorAdvice": [],
+    "effects": { "secretPolice": 2 },
+    "trigger": { "max": { "militaryLoyalty": 45 } }
+  }
+]

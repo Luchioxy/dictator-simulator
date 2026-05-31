@@ -1,0 +1,98 @@
+{
+  "id": "chun",
+  "name": "全斗焕",
+  "country": "韩国",
+  "era": "1980-1988",
+  "rulingStyle": "军事强人",
+  "rulingStyleDescription": "军方忠诚度初始极高，但知识分子和学生永久敌对。靠镇压上台，每逢纪念日触发抗议事件。经济政策延续前任，但创新动力不足。",
+  "skills": [
+    {
+      "id": "chun_gwangju",
+      "name": "光州镇压",
+      "description": "一次性消灭反对派，权力大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 20,
+        "secretPolice": 15
+      },
+      "cost": "永久历史债务，每逢纪念日触发事件",
+      "costEffects": {
+        "publicSupport": -25,
+        "intellectuals": -30
+      }
+    },
+    {
+      "id": "chun_samchung",
+      "name": "三清教育队",
+      "description": "清理社会边缘人，治安提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "informationControl": 15,
+        "secretPolice": 10
+      },
+      "cost": "国际人权批评，年轻人恐惧",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "chun_sports",
+      "name": "体育外交",
+      "description": "举办国际赛事提升声望",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 15,
+        "publicSupport": 10
+      },
+      "cost": "巨额财政支出，实际政治收益有限",
+      "costEffects": {
+        "economy": -15
+      }
+    }
+  ],
+  "historicalBaggage": "靠镇压民众上台——每逢5月触发'光州纪念'事件，处理方式影响后续",
+  "baggageEffects": {
+    "publicSupport": -10
+  },
+  "obsession": "获得'合法总统'的认可，洗刷政变者标签",
+  "difficulty": 4,
+  "quote": "历史会给我公正的评价。",
+  "eventChain": [
+    {
+      "id": "chun_purge",
+      "title": "肃军政变",
+      "triggerRound": 1,
+      "description": "清洗军中异己，稳固权力"
+    },
+    {
+      "id": "chun_memory",
+      "title": "光州记忆",
+      "triggerRound": 3,
+      "description": "如何面对历史，篡改还是回避"
+    },
+    {
+      "id": "chun_rangoon",
+      "title": "仰光爆炸",
+      "triggerRound": 5,
+      "description": "朝鲜暗杀企图，如何回应"
+    },
+    {
+      "id": "chun_north",
+      "title": "北韩特使",
+      "triggerRound": 7,
+      "description": "朝鲜接触，对话还是对抗"
+    },
+    {
+      "id": "chun_june",
+      "title": "六月抗争",
+      "triggerRound": 9,
+      "description": "全民起义，选择镇压还是让步"
+    }
+  ]
+}

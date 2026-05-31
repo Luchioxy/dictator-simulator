@@ -1,0 +1,95 @@
+{
+  "id": "ceausescu",
+  "name": "齐奥塞斯库",
+  "country": "罗马尼亚",
+  "era": "1965-1989",
+  "rulingStyle": "家族王朝",
+  "rulingStyleDescription": "可以任命亲属为顾问，亲属忠诚度100%但能力随机偏低。每任命一个亲属，官僚效率-5%。经济决策偏好宏大项目，实际回报率偏低。",
+  "skills": [
+    {
+      "id": "ceau_birth",
+      "name": "强制生育令",
+      "description": "人口大幅增长，未来劳动力增加",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": -15,
+        "economy": 10
+      },
+      "cost": "民众愤怒，贫困家庭不满暴涨",
+      "costEffects": {
+        "publicSupport": -10
+      }
+    },
+    {
+      "id": "ceau_palace",
+      "name": "大理石宫殿",
+      "description": "花巨资建造世界最大行政大楼",
+      "cooldown": 20,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "internationalPrestige": -15
+      },
+      "cost": "国库大幅消耗，国际嘲笑",
+      "costEffects": {
+        "economy": -30
+      }
+    },
+    {
+      "id": "ceau_systematization",
+      "name": "系统化运动",
+      "description": "强制农村城镇化",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 10
+      },
+      "cost": "摧毁传统社区，民众不满持续累积",
+      "costEffects": {
+        "publicSupport": -15
+      }
+    }
+  ],
+  "historicalBaggage": "经济越搞越差，但你获得的信息永远是'形势一片大好'——所有经济报告显示增长",
+  "baggageEffects": {
+    "economy": -10
+  },
+  "obsession": "建造世界最大的行政大楼，让罗马尼亚成为'建筑奇迹'",
+  "difficulty": 4,
+  "quote": "人民的幸福就是我的幸福。",
+  "eventChain": [
+    {
+      "id": "ceau_debt",
+      "title": "还清外债",
+      "triggerRound": 1,
+      "description": "勒紧裤腰带还债，人民挨饿但国家'独立'"
+    },
+    {
+      "id": "ceau_shoes",
+      "title": "夫人的鞋",
+      "triggerRound": 3,
+      "description": "伊梅尔达式丑闻，处理方式影响民心"
+    },
+    {
+      "id": "ceau_hungarian",
+      "title": "匈牙利族问题",
+      "triggerRound": 5,
+      "description": "少数民族权益，镇压还是安抚"
+    },
+    {
+      "id": "ceau_report",
+      "title": "秘密警察报告",
+      "triggerRound": 7,
+      "description": "发现真实经济数据，选择相信还是无视"
+    },
+    {
+      "id": "ceau_square",
+      "title": "广场上的枪声",
+      "triggerRound": 9,
+      "description": "最终起义，选择镇压还是逃跑"
+    }
+  ]
+}

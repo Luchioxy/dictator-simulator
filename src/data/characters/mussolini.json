@@ -1,0 +1,96 @@
+{
+  "id": "mussolini",
+  "name": "墨索里尼",
+  "country": "意大利",
+  "era": "1922-1943",
+  "rulingStyle": "法西斯表演家",
+  "rulingStyleDescription": "用民族主义狂热和政治表演维持统治，民众支持波动大。个人魅力高但军事决策灾难性。媒体管控强但实际信息泄露严重。",
+  "skills": [
+    {
+      "id": "muss_empire",
+      "name": "罗马帝国梦",
+      "description": "军事扩张，短期声望大幅提升",
+      "cooldown": 12,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 15,
+        "militaryStrength": 10
+      },
+      "cost": "军事实力实际下降，战线过长",
+      "costEffects": {
+        "economy": -15
+      }
+    },
+    {
+      "id": "muss_parade",
+      "name": "法西斯游行",
+      "description": "民众狂热和社会稳定提升",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "publicSupport": 15,
+        "informationControl": 10
+      },
+      "cost": "经济资源被消耗，实际生产力下降",
+      "costEffects": {
+        "economy": -10
+      }
+    },
+    {
+      "id": "muss_axis",
+      "name": "轴心结盟",
+      "description": "与强权结盟，军事提升",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryStrength": 15
+      },
+      "cost": "外交自主权丧失，被绑上战车",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    }
+  ],
+  "historicalBaggage": "靠表演上台——身边人全是机会主义者，忠诚度普遍偏低，每8回合触发'党内叛变'事件",
+  "baggageEffects": {
+    "militaryLoyalty": -10
+  },
+  "obsession": "重建罗马帝国的荣光",
+  "difficulty": 3,
+  "quote": "宁可当一天的狮子，也不当一百年的绵羊。",
+  "eventChain": [
+    {
+      "id": "muss_march",
+      "title": "向罗马进军",
+      "triggerRound": 1,
+      "description": "用威胁而非武力夺取政权"
+    },
+    {
+      "id": "muss_ethiopia",
+      "title": "入侵埃塞俄比亚",
+      "triggerRound": 3,
+      "description": "军事冒险，国际联盟谴责"
+    },
+    {
+      "id": "muss_spain",
+      "title": "西班牙内战",
+      "triggerRound": 5,
+      "description": "支持佛朗哥，消耗资源"
+    },
+    {
+      "id": "muss_axis_pact",
+      "title": "轴心条约",
+      "triggerRound": 7,
+      "description": "与希特勒结盟，被绑上战车"
+    },
+    {
+      "id": "muss_fall",
+      "title": "罗马沦陷",
+      "triggerRound": 9,
+      "description": "盟军入侵，被自己人抛弃"
+    }
+  ]
+}

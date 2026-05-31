@@ -1,0 +1,99 @@
+{
+  "id": "assad",
+  "name": "阿萨德老爹",
+  "country": "叙利亚",
+  "era": "1970-2000",
+  "rulingStyle": "少数派统治",
+  "rulingStyleDescription": "作为什叶派分支（阿拉维派）统治多数逊尼派。靠军队和家族控制，安全机构无处不在。经济靠石油和外部援助。",
+  "skills": [
+    {
+      "id": "assad_hama",
+      "name": "哈马屠杀",
+      "description": "一次性镇压反对派，权力大幅提升",
+      "cooldown": 0,
+      "currentCooldown": 0,
+      "isOneTime": true,
+      "effects": {
+        "militaryLoyalty": 20,
+        "secretPolice": 20
+      },
+      "cost": "永久裂痕，逊尼派仇恨代代相传",
+      "costEffects": {
+        "publicSupport": -30,
+        "intellectuals": -20
+      }
+    },
+    {
+      "id": "assad_lebanon",
+      "name": "黎巴嫩棋局",
+      "description": "控制邻国获得战略纵深和资源",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "economy": 10,
+        "militaryStrength": 10
+      },
+      "cost": "以色列敌对，黎巴嫩关系复杂",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "assad_fortress",
+      "name": "家族堡垒",
+      "description": "安全机构忠诚度锁定高位",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "secretPolice": 15,
+        "militaryLoyalty": 10
+      },
+      "cost": "社会恐惧指数上升，人才外流",
+      "costEffects": {
+        "intellectuals": -10,
+        "foreignCapital": -10
+      }
+    }
+  ],
+  "historicalBaggage": "少数派统治——每10回合爆发一次多数派起义，必须及时处理",
+  "baggageEffects": {
+    "publicSupport": -8
+  },
+  "obsession": "把权力顺利传给儿子，建立王朝",
+  "difficulty": 3,
+  "quote": "选择只有两个：要么我们，要么混乱。",
+  "eventChain": [
+    {
+      "id": "assad_corrective",
+      "title": "纠正运动",
+      "triggerRound": 1,
+      "description": "政变上台后如何建立统治"
+    },
+    {
+      "id": "assad_brotherhood",
+      "title": "穆斯林兄弟会",
+      "triggerRound": 3,
+      "description": "伊斯兰主义反对派崛起"
+    },
+    {
+      "id": "assad_hama_event",
+      "title": "哈马事件",
+      "triggerRound": 5,
+      "description": "大规模镇压，历史转折点"
+    },
+    {
+      "id": "assad_lebanon_war",
+      "title": "黎巴嫩泥潭",
+      "triggerRound": 7,
+      "description": "介入邻国内战"
+    },
+    {
+      "id": "assad_son",
+      "title": "继承人培养",
+      "triggerRound": 9,
+      "description": "把权力传给儿子"
+    }
+  ]
+}

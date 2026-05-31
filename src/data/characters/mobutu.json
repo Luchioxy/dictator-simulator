@@ -1,0 +1,97 @@
+{
+  "id": "mobutu",
+  "name": "蒙博托",
+  "country": "扎伊尔",
+  "era": "1965-1997",
+  "rulingStyle": "掠夺式统治",
+  "rulingStyleDescription": "国家就是你的钱包，国库和个人账户完全共享。用部族忠诚维持统治，效率低下但稳定。矿产资源丰富但收入全被截留。",
+  "skills": [
+    {
+      "id": "mobutu_rename",
+      "name": "改名运动",
+      "description": "把国家/城市/河流都改成自己的名字",
+      "cooldown": 15,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "informationControl": 10
+      },
+      "cost": "权力感上升但国际嘲笑，实际无收益",
+      "costEffects": {
+        "internationalPrestige": -10
+      }
+    },
+    {
+      "id": "mobutu_leopard",
+      "name": "豹皮帽外交",
+      "description": "用矿产换西方支持",
+      "cooldown": 10,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "internationalPrestige": 10,
+        "foreignCapital": 10
+      },
+      "cost": "矿产资源流失，被西方控制",
+      "costEffects": {
+        "economy": -10
+      }
+    },
+    {
+      "id": "mobutu_tribe",
+      "name": "部族任命",
+      "description": "只用本部族人，忠诚大幅提升",
+      "cooldown": 8,
+      "currentCooldown": 0,
+      "isOneTime": false,
+      "effects": {
+        "militaryLoyalty": 15,
+        "secretPolice": 10
+      },
+      "cost": "其他部族不满，效率下降",
+      "costEffects": {
+        "bureaucraticEfficiency": -15,
+        "publicSupport": -10
+      }
+    }
+  ],
+  "historicalBaggage": "国家资源丰富但人民赤贫——反差极大，每隔一段时间触发'国际丑闻'",
+  "baggageEffects": {
+    "publicSupport": -10
+  },
+  "obsession": "让个人财富超过任何非洲领袖",
+  "difficulty": 3,
+  "quote": "在我之前没有扎伊尔，在我之后也不会有。",
+  "eventChain": [
+    {
+      "id": "mobutu_lumumba",
+      "title": "卢蒙巴之死",
+      "triggerRound": 1,
+      "description": "如何处理独立英雄的遗产"
+    },
+    {
+      "id": "mobutu_katanga",
+      "title": "加丹加危机",
+      "triggerRound": 3,
+      "description": "矿产省份叛乱"
+    },
+    {
+      "id": "mobutu_zaire",
+      "title": "扎伊尔更名",
+      "triggerRound": 5,
+      "description": "国家改名，世界震惊"
+    },
+    {
+      "id": "mobutu_diamonds",
+      "title": "钻石换武器",
+      "triggerRound": 7,
+      "description": "与军火商交易"
+    },
+    {
+      "id": "mobutu_kabila",
+      "title": "卡比拉起义",
+      "triggerRound": 9,
+      "description": "反叛军逼近，西方抛弃你"
+    }
+  ]
+}
